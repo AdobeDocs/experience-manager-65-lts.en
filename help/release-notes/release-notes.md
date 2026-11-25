@@ -405,6 +405,25 @@ On AEM Forms on JEE, Reader Extensions does not work on the WebSphere&reg; Liber
 
 This release resolves AEM Forms security vulnerabilities, including XSS, SSRF, and XXE, and updates libraries.
 
+#### Hotfixes {#forms-hotfixes-65-lts-sp3}
+
+Hotfixes for AEM Forms on JEE 6.5 LTS SP3 address security issues in administration, document processing, and workflow services. The fixes strengthen request validation, XML processing, authentication, and output encoding.
+
+* FORMS-23063: Strengthened request validation for operations that change application state.
+* FORMS-25269: Improved request validation when updating server email settings.
+* FORMS-25273: Hardened XML processing when importing custom event configurations in Document Security.
+* FORMS-25296: Improved request validation and XML processing in PDF Generator.
+* FORMS-25337: Hardened XML processing when importing PDF Generator configurations.
+* FORMS-25341: Improved XML parser security in process management.
+* FORMS-25343: Strengthened request validation when updating PDF Forms settings.
+* FORMS-25390: Improved authentication checks for access to process management user information.
+* FORMS-25474: Improved output encoding when displaying certificate revocation list information in Trust Store Management.
+* FORMS-25545: Strengthened authentication for access to out-of-office information.
+* FORMS-25603: Improved authentication checks for access to Document Manager job logs.
+* FORMS-25606: Improved output encoding when displaying certificate details in Trust Store Management.
+* FORMS-26481: Strengthened URL validation in Assembler document processing.
+* FORMS-26799: Improved output encoding in the workflow out-of-office interface.
+
 
 ### Foundation {#foundation-65-lts-sp3}
 
