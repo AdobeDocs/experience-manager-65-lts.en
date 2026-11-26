@@ -31,6 +31,8 @@ This article applies to AEM Forms 6.5 LTS. For AEM 6.5 (non-LTS) deployments, se
 
 >[!NOTE]
 >
+> The following cumulative-hotfix guidance applies to the AEM Forms 6.5 LTS Service Pack 2 JEE hotfix.
+>
 > The hotfixes are designed to be cumulative, encompassing all preceding fixes. When you apply the latest hotfix to a release, it not only addresses the most recent issue but also incorporates all prior bug fixes and enhancements.
 
 ## Hotfixes for AEM Forms 6.5 LTS {#hotfix-for-aem-forms}
@@ -41,6 +43,20 @@ This article applies to AEM Forms 6.5 LTS. For AEM 6.5 (non-LTS) deployments, se
     <td><strong>Date</strong></td>
     <td><strong>Hotfix download link (AEM Software Distribution link)</strong></td>
     <td><strong>Fixed issues</strong></td>
+  </tr>
+  <tr>
+    <td>
+      <strong>Nov 26, 2026</strong><br>
+      <em>Applies to:</em> AEM Forms 6.5 LTS Service Pack 3 JEE deployments<br>
+    </td>
+    <td>
+      <p>Software Distribution links will be added when provided.</p>
+      <p>Prerequisites and installation instructions for the SP3 JEE hotfix will be added after engineering confirmation.</p>
+    </td>
+    <td>
+      <p>This hotfix fixes multiple security vulnerabilities. See the Adobe security bulletin for details of the fixes.</p>
+      <p>A link to the applicable Adobe security bulletin will be added when available.</p>
+    </td>
   </tr>
   <tr>
     <td>
@@ -118,6 +134,8 @@ This article applies to AEM Forms 6.5 LTS. For AEM 6.5 (non-LTS) deployments, se
 </table>
 
 ## Download and install an OSGi Hotfix {#download-install-hotfix}
+
+This procedure applies to OSGi hotfixes. It is not an installation procedure for the SP3 JEE hotfix listed above.
 
 Perform the following steps to download and install the Hotfix:
 
