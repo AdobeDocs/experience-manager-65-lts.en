@@ -54,6 +54,11 @@ This article applies to AEM Forms 6.5 LTS. For AEM 6.5 (non-LTS) deployments, se
       <p>Prerequisites and installation instructions for the SP3 JEE hotfix will be added after engineering confirmation.</p>
     </td>
     <td>
+      <ul>
+        <li><strong>FORMS-30060:</strong> This hotfix resolves PDF Generator failures when converting PostScript (.ps), .eps, and .prn files to PDF, caused by a crash in the native conversion process.</li>
+        <li><strong>FORMS-25674:</strong> This hotfix resolves an issue where opening Interactive Communications in the Agent UI displays a blank page instead of the letter content.</li>
+        <li><strong>FORMS-25563:</strong> This hotfix resolves issues where Interactive Communications draft letters remain stuck while loading, or display missing spaces and unwanted "x" characters after saving or opening print preview.</li>
+      </ul>
       <p>This hotfix fixes multiple security vulnerabilities. See the Adobe security bulletin for details of the fixes.</p>
       <p>A link to the applicable Adobe security bulletin will be added when available.</p>
     </td>
