@@ -31,6 +31,8 @@ This article applies to AEM Forms 6.5 LTS. For AEM 6.5 (non-LTS) deployments, se
 
 >[!NOTE]
 >
+> The following cumulative-hotfix guidance applies to the AEM Forms 6.5 LTS Service Pack 2 JEE hotfix.
+>
 > The hotfixes are designed to be cumulative, encompassing all preceding fixes. When you apply the latest hotfix to a release, it not only addresses the most recent issue but also incorporates all prior bug fixes and enhancements.
 
 ## Hotfixes for AEM Forms 6.5 LTS {#hotfix-for-aem-forms}
@@ -41,6 +43,30 @@ This article applies to AEM Forms 6.5 LTS. For AEM 6.5 (non-LTS) deployments, se
     <td><strong>Date</strong></td>
     <td><strong>Hotfix download link (AEM Software Distribution link)</strong></td>
     <td><strong>Fixed issues</strong></td>
+  </tr>
+  <tr>
+    <td>
+      <strong>Nov 26, 2026</strong><br>
+      <em>Applies to:</em> AEM Forms 6.5 LTS Service Pack 3 JEE deployments<br>
+    </td>
+    <td>
+      <ul>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/WebSphere/Linux/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-LINUX-WEBSPHERE.TAR.GZ">Hotfix for AEM Forms 6.5 LTS SP3 on Linux for WebSphere JEE server</a></li>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/WebSphere/Win/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-WIN-WEBSPHERE.ZIP">Hotfix for AEM Forms 6.5 LTS SP3 on Windows for WebSphere JEE server</a></li>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/JBoss/Linux/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-LINUX-JBOSS.TAR.GZ">Hotfix for AEM Forms 6.5 LTS SP3 on Linux for JBoss JEE server</a></li>
+        <li><a href="https://experience.adobe.com/#/downloads/content/software-distribution/en/aem.html?package=/content/software-distribution/en/details.html/content/dam/aem/public/adobe/packages/cq650/hotfix/aem-6-5-lts-sp3-hotfix-forms-jee/JBoss/Win/ADOBE-AEM-FORMS-JEE-HOTFIX-6.5.LTS.3-WIN-JBOSS.ZIP">Hotfix for AEM Forms 6.5 LTS SP3 on Windows for JBoss JEE server</a></li>
+      </ul>
+      <p>Prerequisites and installation instructions for the SP3 JEE hotfix will be added after engineering confirmation.</p>
+    </td>
+    <td>
+      <ul>
+        <li><strong>FORMS-30060:</strong> This hotfix resolves PDF Generator failures when converting PostScript (.ps), .eps, and .prn files to PDF, caused by a crash in the native conversion process.</li>
+        <li><strong>FORMS-25674:</strong> This hotfix resolves an issue where opening Interactive Communications in the Agent UI displays a blank page instead of the letter content.</li>
+        <li><strong>FORMS-25563:</strong> This hotfix resolves issues where Interactive Communications draft letters remain stuck while loading, or display missing spaces and unwanted "x" characters after saving or opening print preview.</li>
+      </ul>
+      <p>This hotfix fixes multiple security vulnerabilities. See the Adobe security bulletin for details of the fixes.</p>
+      <p>A link to the applicable Adobe security bulletin will be added when available.</p>
+    </td>
   </tr>
   <tr>
     <td>
@@ -118,6 +144,8 @@ This article applies to AEM Forms 6.5 LTS. For AEM 6.5 (non-LTS) deployments, se
 </table>
 
 ## Download and install an OSGi Hotfix {#download-install-hotfix}
+
+This procedure applies to OSGi hotfixes. It is not an installation procedure for the SP3 JEE hotfix listed above.
 
 Perform the following steps to download and install the Hotfix:
 
