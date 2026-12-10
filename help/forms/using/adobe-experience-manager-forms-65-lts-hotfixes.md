@@ -31,8 +31,6 @@ This article applies to AEM Forms 6.5 LTS. For AEM 6.5 (non-LTS) deployments, se
 
 >[!NOTE]
 >
-> The following cumulative-hotfix guidance applies to the AEM Forms 6.5 LTS Service Pack 2 JEE hotfix.
->
 > The hotfixes are designed to be cumulative, encompassing all preceding fixes. When you apply the latest hotfix to a release, it not only addresses the most recent issue but also incorporates all prior bug fixes and enhancements.
 
 ## Hotfixes for AEM Forms 6.5 LTS {#hotfix-for-aem-forms}
