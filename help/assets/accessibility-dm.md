@@ -60,7 +60,7 @@ The focus traversal follows the natural user interface element location on the s
 
 ## Keyboard accessibility support in [!DNL Dynamic Media] viewers {#keyboard-accessibility-for-dm-viewers}
 
-All out-of-the-box [!DNL Dynamic Media] viewers components support keyboard accessibility for your customers.
+All standard [!DNL Dynamic Media] viewers components support keyboard accessibility for your customers.
 
 See [Keyboard accessibility and navigation](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/library/c-keyboard-accessibility.html) in the Dynamic Media Viewers Reference Guide.
 
