@@ -38,7 +38,7 @@ For detailed documentation on the Felix Health Check framework, refer to the [fe
 
 ### AEM Groovy Console support
 
-The AEM Groovy Console version that was being used in AEM 6.5 might not work in AEM 6.5 LTS due to missing guava dependencies. The newly supported version of the AEM Groovy Console is [19.0.8](https://github.com/orbinson/aem-groovy-console/releases/download/19.0.8/aem-groovy-console-all-19.0.8.zip).
+The AEM Groovy Console version that was being used in AEM 6.5 does not work in AEM 6.5 LTS due to missing guava dependencies. The newly supported version of the AEM Groovy Console is [19.0.8](https://github.com/orbinson/aem-groovy-console/releases/download/19.0.8/aem-groovy-console-all-19.0.8.zip).
 
 #### Additional configuration required for AEM Groovy Console
 
@@ -52,7 +52,7 @@ If you are using the AEM Groovy Console, you must explicitly add the following O
 
 Yes, AEM 6.5 LTS supports user-sync. There is no change in the functionality of user-sync between AEM 6.5 and 6.5 LTS.
 
-### The Uber JAR on Maven Central appears to be corrupted — what’s the issue?
+### The Uber JAR on Maven Central appears to be corrupted — what's the issue?
 
 Verify that you are using the Uber JAR with the `apis` classifier. Note that the packaging structure of the Uber JAR has changed in AEM 6.5 LTS. For more information, see [Update the AEM Uber Jar version](/help/sites-deploying/upgrading-code-and-customizations.md#update-the-aem-uber-jar-version).
 
