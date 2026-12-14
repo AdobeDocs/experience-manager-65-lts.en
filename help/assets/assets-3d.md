@@ -54,19 +54,19 @@ See also [3D formats supported](/help/assets/assets-formats.md).
 
 >[!NOTE]
 >
->The 3D Media WCM component and 3D preview on an asset's Details page is not compatible with the latest version of Chrome (97.x). Instead, to work with 3D assets, use Firefox or Safari, or use an earlier version of Chrome (96.x).
+>The 3D Media WCM component and 3D preview on an asset's Details page are not compatible with the latest version of Chrome (97.x). Instead, to work with 3D assets, use Firefox or Safari, or use an earlier version of Chrome (96.x).
 
 ## Quick Start: 3D assets in Dynamic Media {#quick-start-three-d}
 
-The following step-by-step workflow description is designed to help you get up and running quickly with 3D assets in Dynamic Media - Scene7 mode.
+The following step-by-step workflow description is designed to help you begin working with 3D assets in Dynamic Media—Scene7 mode.
 
 >[!IMPORTANT]
 >
->3D assets are not supported in Dynamic Media - Hybrid mode.
+>3D assets are not supported in Dynamic Media—Hybrid mode.
 
-Before you work with 3D assets in Dynamic Media, make sure that your Experience Manager administrator has already enabled and configured Dynamic Media Cloud Services in Dynamic Media - Scene7 mode.
+Before you work with 3D assets in Dynamic Media, make sure that your Experience Manager administrator has already enabled and configured Dynamic Media Cloud Services in Dynamic Media—Scene7 mode.
 
-See [ConfigurE Dynamic Media Cloud Services](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services) in Configuring Dynamic Media - Scene7 mode and [Troubleshoot Dynamic Media - Scene7 mode](/help/assets/troubleshoot-dms7.md).
+See [Configure Dynamic Media Cloud Services](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services) in Configuring Dynamic Media—Scene7 mode and [Troubleshoot Dynamic Media—Scene7 mode](/help/assets/troubleshoot-dms7.md).
 
 1. **Upload 3D assets**
 
@@ -83,7 +83,7 @@ See [ConfigurE Dynamic Media Cloud Services](/help/assets/config-dms7.md#configu
 
     * View 3D assets
 
-        * [View and interacting with 3D assets](#viewing-three-d-assets).
+        * [View and interact with 3D assets](#viewing-three-d-assets).
         * [Manage the Dimensional viewer preset](/help/assets/managing-viewer-presets.md).
 
     * Work with 3D asset metadata
@@ -100,19 +100,19 @@ See [ConfigurE Dynamic Media Cloud Services](/help/assets/config-dms7.md#configu
 
 This section describes how to view and interact with 3D assets two different ways: from within the asset details page and from within the 3D Media component in Experience Manager Sites.
 
-The interactive 3D viewer includes, among other things, a collection of interactive camera controls that let you orbit, zoom, and pan the 3D asset.
+The interactive 3D viewer includes a collection of interactive camera controls that let you orbit, zoom, and pan the 3D asset.
 
-The time it takes to open a 3D asset in the Asset Details page view depends on several factors. These factors include such things as the following:
+The time it takes to open a 3D asset in the Asset Details page view depends on several factors. These factors include the following:
 
 * Bandwidth to the server.
-* Latencies to the server
+* Latencies to the server.
 * Complexity of the image.
 
-In addition, the capabilities of the client computer-such as a workstation, notebook, or mobile touch device-are also important to consider when you manipulate the camera interactively. A reasonably powerful system with good graphics capabilities can make the interactive 3D viewing experience smoother and more favorable.
+In addition, the capabilities of the client computer—such as a workstation, laptop, or mobile touch device—are also important to consider when you manipulate the camera interactively. A reasonably powerful system with good graphics capabilities can make the interactive 3D viewing experience more efficient and effective.
 
 >[!TIP]
 >
->You can open the Dimensional viewer preset in the Viewer Preset Editor to practice navigating a 3D asset without the need to first upload any 3D files. The Dimensional viewer preset has a built-in 3D asset for you to interact with.
+>To practice navigating a 3D asset without the need to upload any 3D files first, you can open the Dimensional viewer preset in the Viewer Preset Editor. The Dimensional viewer preset has a built-in 3D asset for you to interact with.
 >
 >See [Manage viewer presets](/help/assets/managing-viewer-presets.md).
 
@@ -180,7 +180,7 @@ Dynamic Media includes a Dynamic Media 3D Media component that you can use in Ad
 
 * [Add the 3D Media component to the page template](#adding-three-d-media-component-to-page-template)
 * [Add the 3D Media component to a web page](#adding-the-three-d-media-component-to-a-web-page)
-  * [Optional - Configure the 3D Media component](#configuring-the-three-d-component)
+  * [Optional—Configure the 3D Media component](#configuring-the-three-d-component)
 * [Assign a 3D asset to the 3D Media component](#assigning-a-three-d-asset-to-the-component)
 
 ## Add the 3D Media component to the page template {#adding-three-d-media-component-to-page-template}
@@ -203,16 +203,16 @@ Dynamic Media includes a Dynamic Media 3D Media component that you can use in Ad
 
 If you use Experience Manager as your web content management system, you can add 3D assets to your web pages by way of the 3D Media component.
 
-See also [Add Dynamic Media assets on pages](/help/assets/adding-dynamic-media-assets-to-pages.md).
+See also [Add Dynamic Media Assets on pages](/help/assets/adding-dynamic-media-assets-to-pages.md).
 
 **To add the 3D Media component on a web page:**
 
 1. Open Experience Manager Sites and select the web page to which you want to add the Dynamic Media 3D Media component.  
-1. Select the **[!UICONTROL Edit]** (pencil) icon so you can open the page into the page editor. Make sure that **[!UICONTROL Edit]** mode is selected near the upper right of page.
+1. Select the **[!UICONTROL Edit]** (pencil) icon so you can open the page into the page editor. Make sure that **[!UICONTROL Edit]** mode is selected near the upper right of the page.
 
    ![3d-media-component-add](/help/assets/assets-dm/3d-media-component-edit.png)
 
-1. On the toolbar, select the Side Panel icon to toggle or "turn on" the display of the panel.  
+1. On the toolbar, select the Side Panel icon to toggle or enable the display of the panel.  
 
 1. In the side panel, select the plus sign icon to open the **[!UICONTROL Components]** list.
 
@@ -258,7 +258,7 @@ See [Add the 3D Media component to a web page](#adding-the-three-d-media-compone
 
 ## Publish static Dynamic Media 3D assets {#publishing-three-d-assets}
 
-Dynamic Media accepts various 3D file formats that are supported as *static content* in Dynamic Media. Static content means that you can upload and published 3D assets, but there is no support for *variable imaging* or image refitting that is associated with the 3D asset. The reason is because Dynamic Media Imaging Server does not recognize 3D formats. As such, after you publish a 3D asset in Dynamic Media, you have an instant URL that you can copy. The URL for the 3D asset follows the usual Dynamic Media URL structure. However, you cannot edit any parameters in the asset's URL, unlike traditional image assets in Dynamic Media.
+Dynamic Media accepts various 3D file formats that are supported as *static content* in Dynamic Media. Static content means that you can upload and publish 3D assets, but there is no support for *variable imaging* or image refitting that is associated with the 3D asset. The reason is that Dynamic Media Imaging Server does not recognize 3D formats. As such, after you publish a 3D asset in Dynamic Media, you have an instant URL that you can copy. The URL for the 3D asset follows the usual Dynamic Media URL structure. However, you cannot edit any parameters in the asset's URL, unlike traditional image assets in Dynamic Media.
 
 See also [Obtain a URL for a static asset](/help/assets/linking-urls-to-yourwebapplication.md#obtaining-a-url-for-a-static-asset).
 
@@ -266,7 +266,7 @@ In the **[!UICONTROL Card View]**, a small globe icon appears directly below an 
 
 If you use Experience Manager as your WCM, use this publishing method to add the Dynamic Media 3D assets directly on your web page.
 
-See also [Publish Dynamic Media assets](publishing-dynamicmedia-assets.md).
+See also [Publish Dynamic Media Assets](publishing-dynamicmedia-assets.md).
 
 See also [Publish pages](/help/sites-authoring/publishing-pages.md).
 
@@ -289,7 +289,7 @@ See also [Publish pages](/help/sites-authoring/publishing-pages.md).
 
     ![3d-asset-url](/help/assets/assets-dm/3d-asset-url.png)
 
-1. Select **[!UICONTROL URL]** so you can display the 3D asset's direct production URL which you can copy and use on web pages. 
+1. Select **[!UICONTROL URL]** so you can display the 3D asset's direct production URL, which you can copy and use on web pages. 
 
 ### Alternate methods for publishing Dynamic Media 3D assets using the Dimensional viewer {#alternate-publish-methods}
 
