@@ -79,7 +79,7 @@ For the complete list, see [Fixed issues in 6.5 LTS, Service Pack 3](#fixed-issu
 
 ### [!DNL Sites]{#sites-65-LTS-SP3}
 
-* AEM 6.5 LTS, Service Pack 3 includes the Crosswalk bundles, content package, system users, service-user mappings, feature toggles, and required OSGi configuration. Fresh installations provide the Crosswalk prerequisites automatically and require only customer-specific runtime configuration. (SITES-41596)
+* AEM 6.5 LTS, Service Pack 3 includes the Crosswalk bundles, content package, system users, service-user mappings, feature toggles, and required OSGi configuration. New installations provide the Crosswalk prerequisites automatically and require only customer-specific runtime configuration. (SITES-41596)
 * AEM 6.5 LTS, Service Pack 3 updates `cq-wcm-core` to support Crosswalk on Adobe Managed Services. The update adds template creation and Universal Editor access while removing obsolete custom code and feature toggles. (SITES-37657)
 
 
@@ -146,7 +146,7 @@ For the complete list, see [Fixed issues in 6.5 LTS, Service Pack 3](#fixed-issu
 * Text on the Delete button now provides sufficient contrast against its red background. Users can identify the action more easily before confirming deletion. (SITES-24772)
 * Canvas cards no longer expose separate image and heading links that lead to the same destination. A single link reduces duplicate keyboard stops and repeated screen reader announcements. (SITES-24947)
 * List View now displays the manual movement button with greater visual prominence. Updated icon size, weight, and contrast make the control easier to locate and use. (SITES-24951)
-* Header buttons now provide concise accessible names: Search, Apps, Help, Inbox, and User. Screen readers no longer announce redundant terms such as "clickable" or "graphic" during keyboard navigation. (SITES-24715)
+* Header buttons now provide concise accessible names: Search, Apps, Help, Inbox, and Account. Screen readers no longer announce redundant terms such as "clickable" or "graphic" during keyboard navigation. (SITES-24715)
 * Links in App Navigation now display stronger visual emphasis. Increased text size and weight improve readability for users with low vision or color-vision differences. (SITES-24723)
 * Inbox links now use semantic list markup. Screen readers can identify the links as a related group, announce the item count, and support more efficient navigation. (SITES-24730)
 * Tooltip controls in the User Preferences dialog box now expose descriptive accessible names. Screen readers announce each control's purpose instead of saying "blank" before reading the tooltip content. (SITES-24732)
@@ -548,8 +548,8 @@ See also [Update the AEM Uber Jar version](/help/sites-deploying/upgrading-code-
 
 Applies to: AEM 6.5 LTS (On-Premise) customers installing Service Pack 3 (SP3). SP3 is delivered as a Quickstart JAR.
 
-**Why this upgrade practice is important**
-SP2 for AEM 6.5 LTS ships as a Quickstart JAR rather than a ZIP to install through Package Manager. On-premise customers upgrade by replacing the Quickstart JAR, extracting it, and restarting. This method is consistent with Adobe's standard upgrade procedure.
+**Importance of this upgrade practice**
+SP2 for AEM 6.5 LTS ships as a Quickstart JAR rather than a ZIP to install through Package Manager. On-premise customers upgrade by replacing the Quickstart JAR, unpacking it, and restarting. This method is consistent with Adobe's standard upgrade procedure.
 
 
 **Recommended upgrade flow (Author or Publish)**
