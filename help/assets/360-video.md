@@ -29,49 +29,49 @@ role_v2:
 ---
 # 360/VR Video {#vr-video}
 
-360-degree videos record a view in every direction at the same time. They are shot using an omnidirectional camera or a collection of cameras. During playback on a flat display, the user has control of the viewing angle; playbacks on mobile devices usually use their built-in gyroscopic controls.
+360-degree videos record a view in every direction at the same time. They are shot using an omnidirectional camera or a collection of cameras. During playback on a flat display, the user has control of the viewing angle; playback on mobile devices usually uses their built-in gyroscopic controls.
 
 Dynamic Media &ndash; Scene7 mode includes native support for the delivery of 360 video assets. By default, no additional configuration is necessary for viewing or playback. You deliver 360 Video using standard video extensions such as .mp4, .mkv, and .mov. The most common codec is H.264.
 
 This section describes working with the 360/VR Video viewer to render equirectangular video for an immersive viewing experience of a room, property, location, landscape, medical procedure, and so on.
 
-Spatial audio is not currently supported; if audio is mixed in stereo, the balance (L/R) does not change as the customer changes the camera viewing angle.
+Spatial audio is not currently supported; if audio is mixed in stereo, the balance (L/R) does not change as the user changes the camera viewing angle.
 
 See also [Managing Viewer Presets](/help/assets/managing-viewer-presets.md).
 
-## 360 Video in action {#video-in-action}
+## 360 Video overview {#video-in-action}
 
-Select [Space Station 360](https://s7d1.scene7.com/s7viewers/html5/Video360Viewer.html?asset=Viewers/space_station_360-AVS) to open a browser window and watch a 360-degree video. During video playback, drag the mouse pointer to a new location to change the viewing angle.
+Select [Space Station 360](https://s7d1.scene7.com/s7viewers/html5/Video360Viewer.html?asset=Viewers/space_station_360-AVS) to open a browser window and watch a 360-degree video. To change the viewing angle during video playback, drag the mouse pointer to a new location.
 
 ![360-video sample with the international space station floating in outer space and the earth and sun behind it.](assets/6_5_360videoiss_simplified.png)
 *Video frame from Space Station 360*
 
 ## 360/VR Video and Adobe Premiere Pro {#vr-video-and-adobe-premiere-pro}
 
-You can use Adobe Premier Pro to view and edit 360/VR footage. For example, you can place logos and text properly in a scene and apply effects and transitions that are designed specifically for equirectangular media.
+You can use Adobe Premiere Pro to view and edit 360/VR footage. For example, you can add logos, text, effects, or transitions.
 
-See [Edit 360/VR video](https://helpx.adobe.com/premiere-pro/how-to/edit-360-vr-video.html).
+See [Edit 360/VR video](https://helpx.adobe.com/premiere/desktop/edit-projects/edit-vr-content/vr-editing-in-premiere.html).
 
 ## Upload assets for use with the 360 Video viewer {#uploading-assets-for-use-with-the-video-viewer}
 
-360 video assets that are uploaded into Adobe Experience Manager are labeled as **Multimedia** on an Asset page, similar to normal video asset.
+360 video assets that are uploaded into Adobe Experience Manager are labeled as **Multimedia** on an Asset page, similar to normal video assets.
 
 ![6_5_360video-selecttopreview](assets/6_5_360video-selecttopreview.png)
 *An uploaded 360-video asset seen in the Card view. The asset is labeled as Multimedia.*
 
 **Upload assets for use with the 360 Video viewer:**
 
-1. Create a folder that is dedicated to your 360-video asset.
+1. Create a folder that is dedicated to your 360-video assets.
 1. [Apply an adaptive video profile to the folder](/help/assets/video-profiles.md#applying-a-video-profile-to-folders).
 
-   Rendering 360-video content places higher requirements for source video resolution and for encoded renditions resolution than standard non-360 video content.
+   Rendering 360-video content requires higher source video and encoded rendition resolutions than standard non-360 video content.
 
-   You can use the out-of-the-box Adaptive Video Profile that already comes with Dynamic Media. However, it results in perceptibly lower 360-video quality than you would get for non-360 video encoded with the same settings rendered with a non-360 video viewer. Therefore, if high quality 360 video is required, do the following:
+   You can use the standard Adaptive Video Profile that already comes with Dynamic Media. However, it results in lower 360-video quality than non-360 video encoded with the same settings and rendered with a non-360 video viewer. Therefore, if high quality 360 video is required, do the following:
 
-    * Ideally, your original 360-video content is best to have either one of the following resolutions:
+    * Ideally, your original 360-video content should have one of the following resolutions:
 
-        * 1080p - 1920 x 1080, known as Full HD or FHD resolution or,
-        * 2160p - 3840 x 2160, known as 4k, UHD, or Ultra HD resolution. This large display resolution is most often found on premium television sets and computer monitors. The 2160p resolution is often called "4k" because the width is close to 4000 pixels. In other words, it offers four times the pixels of 1080p.
+        * 1080p - 1920 x 1080, known as Full HD or FHD resolution or
+        * 2160p - 3840 x 2160, known as 4k, UHD, or Ultra HD resolution. This large display resolution is most often found on premium television sets and computer monitors. The 2160p resolution is called "4k" because the width is approximately 4000 pixels. Specifically, it offers four times the pixels of 1080p.
 
     * [Create a custom Adaptive Video Profile](/help/assets/video-profiles.md#creating-a-video-encoding-profile-for-adaptive-streaming) with higher-quality renditions. For example, create an Adaptive Video Profile that contains the following three settings:
 
@@ -81,7 +81,7 @@ See [Edit 360/VR video](https://helpx.adobe.com/premiere-pro/how-to/edit-360-vr-
 
     * Process 360-video content in a folder that is dedicated exclusively to 360 video assets.
 
-   This approach places greater demands on the network and CPU of the end user.
+   This approach places greater demands on the network and CPUs of end users.
 
 1. [Upload your video to the folder](/help/assets/managing-video-assets.md#upload-and-preview-video-assets).
 
@@ -104,14 +104,14 @@ Start by uploading 360 Videos.
 
 ## Preview 360 Video {#previewing-video}
 
-You can use Preview to see what your 360 Video looks like to customers and ensure it is behaving as expected.
+You can use Preview to see what your 360 Video looks like to customers. This ensures it is behaving as expected.
 
 See also [Edit viewer presets](/help/assets/managing-viewer-presets.md#editing-viewer-presets).
 
 When you are satisfied with the 360 Video, you can publish it.
 
 See [Embed the Video or Image Viewer on a Web Page](/help/assets/embed-code.md).
-See [Link URLs to your web application](/help/assets/linking-urls-to-yourwebapplication.md). The URL-based method of linking is not possible if your interactive content has links with relative URLs, particularly links to Experience Manager Sites pages.
+See [Link URLs to your web application](/help/assets/linking-urls-to-yourwebapplication.md). The URL-based method of linking is not possible if your interactive content has links with relative URLs, such as links to Experience Manager Sites pages.
 See [Add Dynamic Media Assets to pages](/help/assets/adding-dynamic-media-assets-to-pages.md).
 
 **To preview 360 Video:**
@@ -129,13 +129,13 @@ See [Add Dynamic Media Assets to pages](/help/assets/adding-dynamic-media-assets
    From the Viewers list, select **[!UICONTROL Video360_social]**, then do one of the following:
 
     * Drag the mouse pointer across the video if you want to alter the viewing angle of the static scene.
-    * Select the video's **[!UICONTROL Play]** button if you want to begin playback. As the video plays, drag the mouse pointer across the video to alter your viewing angle.
+    * Select the video's **[!UICONTROL Play]** button if you want to begin playback. To alter your viewing angle as the video plays, drag the mouse pointer across the video.
 
    ![A screenshot of the international space station floating in outer space with the earth and sun in the background](assets/6_5_360video-preview-video360-social.png)*A 360-video screenshot.*
 
     * From the Viewers list, select **[!UICONTROL Video360VR]**.
 
-        Virtual Reality (VR) video is immersive video content that is accessed by using virtual reality headsets. As with ordinary videos, you create VR videos at the beginning when a video is being recorded or captured using 360-degree video cameras.
+        Virtual Reality (VR) video is immersive video content that users access using virtual reality headsets. As with ordinary videos, you create VR videos at the beginning when a video is being recorded or captured using 360-degree video cameras.
 
    ![A screenshot of a close-up of the international space station floating in outer space with the earth and sun partially visible in the background](assets/6_5_360video-preview-video360vr.png)
    *A 360 VR video screenshot.*
@@ -146,7 +146,7 @@ See [Add Dynamic Media Assets to pages](/help/assets/adding-dynamic-media-assets
 
 Publish the 360 Video so you can use it. Publishing a 360 Video activates the URL and Embed Code. It also publishes the 360 Video to the Dynamic Media cloud which is integrated with a CDN for scalable and performant delivery.
 
-See [Publish Dynamic Media assets](/help/assets/publishing-dynamicmedia-assets.md) for details on how to publish 360 Video.
+See [Publish Dynamic Media Assets](/help/assets/publishing-dynamicmedia-assets.md) for details on how to publish 360 Video.
 See also [Embed the Video or Image Viewer on a web page](/help/assets/embed-code.md).
-See also [Link URLs to your web application](/help/assets/linking-urls-to-yourwebapplication.md). The URL-based method of linking is not possible if your interactive content has links with relative URLs, particularly links to Experience Manager Sites pages.
-See also [Add Dynamic Media assets to pages](/help/assets/adding-dynamic-media-assets-to-pages.md).
+See also [Link URLs to your web application](/help/assets/linking-urls-to-yourwebapplication.md). The URL-based method of linking is not possible if your interactive content has links with relative URLs, such as links to Experience Manager Sites pages.
+See also [Add Dynamic Media Assets to pages](/help/assets/adding-dynamic-media-assets-to-pages.md).
