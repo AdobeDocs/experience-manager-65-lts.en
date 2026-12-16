@@ -27,16 +27,16 @@ role_v2:
 ---
 # Configure Dynamic Media - Scene7 mode{#configuring-dynamic-media-scene-mode}
 
-If you use Adobe Experience Manager set up for different environments, such as development, staging, and production, configure Dynamic Media Cloud Services for each one of those environments.
+If you use Adobe Experience Manager in different environments, configure Dynamic Media Cloud Services for each.
 
 ## Architecture diagram of Dynamic Media - Scene7 mode {#architecture-diagram-of-dynamic-media-scene-mode}
 
 The following architecture diagram describes how Dynamic Media - Scene7 mode works.
 
-With the new architecture, Experience Manager is responsible for primary source assets and synchs with Dynamic Media for asset processing and publishing:
+With the new architecture, Experience Manager is responsible for primary source assets and syncs with Dynamic Media for asset processing and publishing:
 
 1. When the primary source asset is uploaded to Experience Manager, it is replicated to Dynamic Media. At that point, Dynamic Media handles all asset processing and rendition generation, such as video encoding and dynamic variants of an image. 
-(In Dynamic Media - Scene7 mode, the default upload file size is 2 GB or less. To enable upload file sizes of 2 GB up to 15 GB, see [(Optional) Configure Dynamic Media - Scene7 mode for upload of assets larger than 2 GB](#optional-config-dms7-assets-larger-than-2gb).)
+(Dynamic Media - Scene7 mode defaults to 2 GB or less. To enable uploads up to 15 GB, see [(Optional) Configure Dynamic Media - Scene7 mode for upload of assets larger than 2 GB](#optional-config-dms7-assets-larger-than-2gb).)
 1. After the renditions are generated, Experience Manager can securely access and preview the remote Dynamic Media renditions (no binaries are sent back to the Experience Manager instance).
 1. After content is ready to be published and approved, it triggers the Dynamic Media service to push content out to delivery servers and cache content at the CDN (Content Delivery Network).
 
@@ -44,7 +44,7 @@ With the new architecture, Experience Manager is responsible for primary source 
 
 >[!IMPORTANT]
 >
->The following list of features requires that you use the out-of-the-box CDN that is bundled with Adobe Experience Manager - Dynamic Media. Any other custom CDN is not supported with these features.
+>The following list of features requires that you use the standard CDN that is bundled with Adobe Experience Manager - Dynamic Media. Any other custom CDN is not supported with these features.
 >
 >* [Smart Imaging](/help/assets/imaging-faq.md)
 >* [Cache invalidation](/help/assets/invalidate-cdn-cache-dynamic-media.md)
@@ -55,13 +55,13 @@ With the new architecture, Experience Manager is responsible for primary source 
 
 ## Enable Dynamic Media in Scene7 mode {#enabling-dynamic-media-in-scene-mode}
 
-[Dynamic Media](https://business.adobe.com/products/experience-manager/assets/dynamic-media.html) is disabled by default. To take advantage of Dynamic Media features, you must enable it.
+Adobe disables [Dynamic Media](https://business.adobe.com/products/experience-manager/assets/dynamic-media.html) by default. To use Dynamic Media features, you must enable it.
 
 >[!WARNING]
 >
->Dynamic Media - Scene7 mode is for the *Experience Manager Author instance only*. As such, you must configure `runmode=dynamicmedia_scene7` on the Experience Manager Author instance, *not* the Experience Manager Publish instance.
+>Dynamic Media - Scene7 mode is for the *Experience Manager Author instance only*. Therefore, you must configure `runmode=dynamicmedia_scene7` on the Experience Manager Author instance, rather than on the Experience Manager Publish instance.
 
-To enable Dynamic Media, start up Experience Manager using `dynamicmedia_scene7` run mode from the command line by entering the following in a terminal window (example port used is 4502):
+To enable Dynamic Media, configure Experience Manager using `dynamicmedia_scene7` run mode from the command line by entering the following in a terminal window (example port used is 4502):
 
 ```shell {.line-numbers}
 java -Xms4096m -Xmx4096m -Doak.queryLimitInMemory=500000 -Doak.queryLimitReads=500000 -jar cq-quickstart-6.5.0.jar -gui -r author,dynamicmedia_scene7 -p 4502
@@ -87,7 +87,7 @@ To migrate any custom viewer presets and configurations that you have created fr
 
 The installation of feature pack 18912 is *optional*.
 
-Feature pack 18912 lets you either bulk ingest assets by way of FTP, or migrate assets from either Dynamic Media - Hybrid mode or Dynamic Media Classic into Dynamic Media - Scene7 mode on Experience Manager. It is available from [Adobe Professional Services](https://business.adobe.com/customers/consulting-services/main.html).
+Feature pack 18912 lets you bulk ingest assets via FTP or migrate assets from Dynamic Media - Hybrid or Dynamic Media Classic into Dynamic Media - Scene7 mode on Experience Manager. It is available from [Adobe Professional Services](https://business.adobe.com/customers/consulting-services/main.html).
 
 See [Install feature pack 18912 for bulk asset migration](/help/assets/bulk-ingest-migrate.md) for more information.
 
@@ -103,7 +103,7 @@ See [Install feature pack 18912 for bulk asset migration](/help/assets/bulk-inge
 
 1. In Experience Manager Author mode, select the Experience Manager logo to access the global navigation console and select the Tools icon, then go to **[!UICONTROL Cloud Services]** > **[!UICONTROL Dynamic Media Configuration]**.
 1. On the Dynamic Media Configuration Browser page, in the left pane, select **[!UICONTROL global]** (do not select the folder icon to the left of **[!UICONTROL global]**), then select **[!UICONTROL Create]**.
-1. On the **[!UICONTROL Create Dynamic Media Configuration]** page, enter a title, the Dynamic Media account email address, password, then select your region. This information is provided to you by Adobe in the provisioning email. Contact Adobe Customer Support if you did not receive the email.
+1. On the **[!UICONTROL Create Dynamic Media Configuration]** page, enter a title, the Dynamic Media account email address, password, then select your region. Adobe provides this information in the provisioning email. Contact Adobe Customer Support if you did not receive the email.
 
    Select **[!UICONTROL Connect to Dynamic Media]**.
 
@@ -116,13 +116,13 @@ See [Install feature pack 18912 for bulk asset migration](/help/assets/bulk-inge
 
       The **[!UICONTROL Current Password]** field is intentionally pre-filled and hidden from interaction.
 
-      If necessary, you can check the spelling of a password you have typed or retyped by selecting the password eye icon to reveal the password. Select the icon again to hide the password.
+      If necessary, you can check the spelling of a password you have typed or retyped by selecting the password icon to reveal the password. Select the icon again to hide the password.
 
 1. In the **[!UICONTROL Repeat Password]** field, retype the new password, then select **[!UICONTROL Done]**.
 
    The new password is saved when you select **[!UICONTROL Save]** in the upper-right corner of the **[!UICONTROL Create Dynamic Media Configuration]** page.
 
-   If you selected **[!UICONTROL Cancel]** in the **[!UICONTROL Change Password]** dialog box, you must still enter a new password when you save the newly created Dynamic Media configuration.
+   If you select **[!UICONTROL Cancel]** in the **[!UICONTROL Change Password]** dialog box, you must still enter a new password when you save the new Dynamic Media configuration.
   
    See also [Change the password to Dynamic Media](#change-dm-password).
 
@@ -150,10 +150,10 @@ See [Install feature pack 18912 for bulk asset migration](/help/assets/bulk-inge
     * **[!UICONTROL Secure Preview Server]** - lets you specify the URL path to your secure renditions preview server. That is, after renditions are generated, Experience Manager can securely access and preview the remote Dynamic Media renditions (no binaries are sent back to the Experience Manager instance).
       Unless you have a special arrangement to use your own company's server or a special server, Adobe recommends that you leave this setting as specified.
 
-    * **[!UICONTROL Sync all content]** - <!-- NEW OPTION, CQDOC-15371, Added March 4, 2020-->Selected by default. Deselect this option if you want to selectively include or exclude assets from the sync to Dynamic Media. Deselecting this option lets you can choose from the following two Dynamic Media sync modes:
+    * **[!UICONTROL Sync all content]** - <!-- NEW OPTION, CQDOC-15371, Added March 4, 2020-->Selected by default. Deselect this option if you want to include or exclude assets from the sync to Dynamic Media selectively. Deselecting this option lets you choose from the following two Dynamic Media sync modes:
 
     * **[!UICONTROL Dynamic Media sync mode]**
-        * **[!UICONTROL Enabled by default]** - The configuration is applied to all folders by default unless you mark a folder specifically for exclusion. <!-- you can then deselect the folders that you do not want the configuration applied to.-->
+        * **[!UICONTROL Enabled by default]** - The system applies the configuration to all folders by default unless you mark a folder specifically for exclusion. <!-- you can then deselect the folders that you do not want the configuration applied to.-->
         * **[!UICONTROL Disabled by default]** - The configuration is not applied to any folder until you explicitly mark a selected folder for sync to Dynamic Media.
         To mark a selected folder for sync to Dynamic Media, select an asset folder, then on the toolbar, select **[!UICONTROL Properties]**. On the **[!UICONTROL Details]** tab, in the **[!UICONTROL Dynamic Media sync mode]** drop-down list, choose from the following three options. When you are done, select **[!UICONTROL Save]**. *Remember: these three options are not available if you selected **[!UICONTROL Sync all content]** earlier.* See also [Work with Selective Publish at the folder level in Dynamic Media](/help/assets/selective-publishing.md).
             * **[!UICONTROL Inherited]** - No explicit sync value on the folder; instead, the folder inherits the sync value from one of its ancestor folders or the default mode in the cloud configuration. The detailed status for inherited shows by way of a tooltip.
@@ -167,9 +167,9 @@ See [Install feature pack 18912 for bulk asset migration](/help/assets/bulk-inge
    >After an asset is activated, any updates are immediately published live to S7 Delivery.
 
 1. Select **[!UICONTROL Save]**.
-1. To securely preview Dynamic Media content before it gets published, Experience Manager Author uses token-based validation and hence Experience Manager Author previews Dynamic Media content by default. However, you can "allowlist" more IPs to provide users access to securely preview content. To set up this action in Experience Manager, see [Configure Dynamic Media Publish Setup for Image Server - Security tab](/help/assets/dm-publish-settings.md#security-tab).
+1. To preview Dynamic Media content securely before it gets published, Experience Manager Author uses token-based validation; hence, Experience Manager Author previews Dynamic Media content by default. However, you can "allowlist" more IPs to provide users access to securely preview content. To set up this action in Experience Manager, see [Configure Dynamic Media Publish Setup for Image Server - Security tab](/help/assets/dm-publish-settings.md#security-tab).
 
-If you want to further customize your configuration, such as enabling ACL (Access Control List) permissions, you can optionally complete any of the tasks under [(Optional) Configure Advanced Settings in Dynamic Media - Scene7 mode](#optional-configuring-advanced-settings-in-dynamic-media-scene-mode).
+To customize your configuration, such as enabling ACL permissions, complete the tasks under [(Optional) Configure Advanced Settings in Dynamic Media - Scene7 mode](#optional-configuring-advanced-settings-in-dynamic-media-scene-mode).
 
 <!--
 1. To securely preview Dynamic Media content before it gets published, Experience Manager uses token-based validation and hence Experience Manager Author previews Dynamic Media content by default. However, you can *allowlist* more IPs to provide users access to securely preview content. To set up this action in Experience Manager, see [Configure Dynamic Media Publish Setup for Image Server - Security tab](/help/assets/dm-publish-settings.md#security-tab).     * In Experience Manager Author mode, select the Experience Manager logo to access the global navigation console.
@@ -183,7 +183,7 @@ If you want to further customize your configuration, such as enabling ACL (Acces
 
 You are now finished with the basic configuration; you are ready to use Dynamic Media - Scene7 mode.
 
-### Change the password to Dynamic Media {#change-dm-password}
+### Change the password for Dynamic Media {#change-dm-password}
 
 Password expiration in Dynamic Media is set to 100 years from the current system date.
 
@@ -194,11 +194,11 @@ The password must contain at least one of each of the following:
 * Number
 * Special character: `# $ & . - _ : { }`
 
-If necessary, you can check the spelling of a password you have typed or retyped by selecting the password eye icon to reveal the password. Select the icon again to hide the password.
+If necessary, you can check the spelling of a password you have typed or retyped by selecting the password icon to reveal the password. Select the icon again to hide the password.
 
 The changed password is saved when you select **[!UICONTROL Save]** in the upper-right corner of the **[!UICONTROL Edit Dynamic Media Configuration]** page.
 
-**To change the password to Dynamic Media:**
+**To change the password for Dynamic Media:**
 
 1. In Experience Manager Author mode, select the Experience Manager logo to access the global navigation console.
 1. On the left of the console, select the Tools icon, then go to **[!UICONTROL Cloud Services] > [!UICONTROL Dynamic Media Configuration]**.
@@ -216,7 +216,7 @@ The changed password is saved when you select **[!UICONTROL Save]** in the upper
 
 ## (Optional) Configure Advanced Settings in Dynamic Media - Scene7 mode {#optional-configuring-advanced-settings-in-dynamic-media-scene-mode}
 
-If you want to further customize the configuration and setup of Dynamic Media - Scene7 mode, or optimize its performance, you can complete one or more of the following *optional* tasks:
+If you want to customize the configuration and setup of Dynamic Media - Scene7 mode further, or optimize its performance, you can complete one or more of the following *optional* tasks:
 
 * [(Optional) Enable ACL permissions in Dynamic Media - Scene7 mode](#optional-enable-acl)
 
@@ -224,9 +224,9 @@ If you want to further customize the configuration and setup of Dynamic Media - 
 
 * [(Optional) Setup and configuration of Dynamic Media - Scene7 mode settings](#optional-setup-and-configuration-of-dynamic-media-scene7-mode-settings)
 
-* [(Optional) Tune the performance of Dynamic Media - Scene7 mode](#optional-tuning-the-performance-of-dynamic-media-scene-mode)
+* [(Optional) Optimize the performance of Dynamic Media - Scene7 mode](#optional-tuning-the-performance-of-dynamic-media-scene-mode)
 
-* [(Optional) Filter assets for replication](#optional-filtering-assets-for-replication)
+* [(Optional) Filter Assets for replication](#optional-filtering-assets-for-replication)
 
 ### (Optional) Enable Access Control List permissions in Dynamic Media - Scene7 mode {#optional-enable-acl}
 
@@ -242,7 +242,7 @@ When you run Dynamic Media - Scene7 mode on AEM, it currently forwards `/is/imag
 
    ![2019-08-02_16-17-29](assets/2019-08-02_16-17-29.png)
 
-1. On the page, scroll to the name *Adobe CQ Scene7 PlatformServer*.
+1. On the page, scroll down to the name *Adobe CQ Scene7 PlatformServer*.
 
 1. To the right of the name, select the pencil icon (**[!UICONTROL Edit the configuration values]**).
 
@@ -261,7 +261,7 @@ In Dynamic Media - Scene7 mode, the default asset upload file size is 2 GB or le
 
 If you intend to use this feature, be aware of the following prerequisites and points:
 
-* You must be running Experience Manager 6.5 LTS in Dynamic Media - Scene7 mode.
+* Run Experience Manager 6.5 LTS in Dynamic Media - Scene7 mode.
 * This large upload feature is only supported for [*Managed Services*](https://business.adobe.com/products/experience-manager/managed-services.html) customers.
 * Be sure that your Experience Manager instance is configured with Amazon S3 or Microsoft&reg; Azure Blob storage.
 
@@ -274,7 +274,7 @@ If you intend to use this feature, be aware of the following prerequisites and p
     To enable Direct Binary Access download, set property `presignedHttpDownloadURIExpirySeconds > 0` in the datastore configuration. The value should be long enough to download larger binaries and possibly retry.
 
 * Assets larger than 15 GB do not get uploaded. (The size limit is set in step 8 below.)
-* When the **[!UICONTROL Dynamic Media Reprocess]** assets workflow is triggered on a folder, it reprocesses any large assets that are already in sync with the Dynamic Media company. However, if any large assets are not yet synced in the folder, it does not upload the asset. Therefore, to sync existing large assets in Dynamic Media, you can run **[!UICONTROL Dynamic Media Reprocess]** assets workflow on individual assets.
+* When the **[!UICONTROL Dynamic Media Reprocess]** Assets workflow is triggered on a folder, it reprocesses any large assets that are already in sync with the Dynamic Media company. However, if any large assets are not yet synced in the folder, it does not upload the assets. Therefore, to sync existing large assets in Dynamic Media, you can run **[!UICONTROL Dynamic Media Reprocess]** Assets workflow on individual assets.
 
 **To configure Dynamic Media - Scene7 mode for upload of assets larger than 2 GB:**
 
@@ -313,7 +313,7 @@ You can enter a value up to 15 GB (`2013265920` bytes). In this case, uploaded a
 
 1. Near the upper-left corner of the CRXDE Lite window, select **[!UICONTROL Save All]**.
 
-   *Now set the timeout for the Adobe Granite Workflow External Process Job Handler by doing the following:*
+   *Set the timeout for the Adobe Granite Workflow External Process Job Handler by doing the following:*
 
 1. In Experience Manager, select the Experience Manager logo to access the global navigation console.
 1. Do either one of the following:
@@ -330,7 +330,7 @@ You can enter a value up to 15 GB (`2013265920` bytes). In this case, uploaded a
 
 1. In the lower-right corner of the dialog box, select **[!UICONTROL Save]**.
 
-   *Now set the timeout for the Scene7 Direct Binary Upload process step by doing the following:*
+   *Set the timeout for the Scene7 Direct Binary Upload process step by doing the following:*
 
 1. In Experience Manager, select the Experience Manager logo to access the global navigation console.
 1. Navigate to **[!UICONTROL Tools]** > **[!UICONTROL Workflow]** > **[!UICONTROL Models]**.
@@ -377,7 +377,7 @@ See [Configure Image Presets](/help/assets/managing-image-presets.md).
 
 #### Edit MIME types for supported formats {#editing-mime-types-for-supported-formats}
 
-You can define which asset types are processed by Dynamic Media and customize advanced asset processing parameters. For example, you can specify asset processing parameters to do the following:
+You can define which asset types Dynamic Media processes and customize advanced asset processing parameters. For example, you can specify asset processing parameters to do the following:
 
 * Convert an Adobe PDF to an eCatalog asset.
 * Convert an Adobe Photoshop Document (.PSD) to a banner template asset for personalization.
@@ -398,7 +398,7 @@ See [Uploading Assets](/help/assets/manage-assets.md#uploading-assets).
 1. Under the mimeTypes folder, select a mime type.
 1. On the right side of the CRXDE Lite page, in the lower portion:
 
-    * Double-click the **[!UICONTROL enabled]** field. By default all asset mime types are enabled (set to **[!UICONTROL true]**), which means the assets are synched to Dynamic Media for processing. If you want to exclude this asset mime type from being processed, change this setting to **[!UICONTROL false]**.
+    * Double-click the **[!UICONTROL enabled]** field. By default, all asset mime types are enabled (set to **[!UICONTROL true]**), which means the assets are synced to Dynamic Media for processing. If you want to exclude this asset mime type from being processed, change this setting to **[!UICONTROL false]**.
 
     * Double-select **[!UICONTROL jobParam]** to open its associated text field. See [Supported Mime Types](/help/assets/assets-formats.md#supported-mime-types) for a list of permitted processing parameter values that you can use for a given mime type.
 
@@ -411,7 +411,7 @@ See [Uploading Assets](/help/assets/manage-assets.md#uploading-assets).
 
 #### Adding MIME types for unsupported formats {#adding-mime-types-for-unsupported-formats}
 
-You can add custom MIME types for unsupported formats in Experience Manager Assets. Ensure any new node that you add in CRXDE Lite is not deleted by Experience Manager by moving the MIME type before `image_`. Also, be sure that its enabled value is set to **[!UICONTROL false]**.
+You can add custom MIME types for unsupported formats in Experience Manager Assets. Ensure Experience Manager does not delete any new node you add in CRXDE Lite by placing the MIME type before `image_`. Also, be sure that its enabled value is set to **[!UICONTROL false]**.
 
 **To add MIME types for unsupported formats:**
 
@@ -423,7 +423,7 @@ You can add custom MIME types for unsupported formats in Experience Manager Asse
 
    ![2019-08-02_16-17-29](assets/2019-08-02_16-17-29.png)
 
-1. On the page, scroll down to the name *Adobe CQ Scene7 Asset MIME type Service* as seen the following screenshot. To the right of the name, select the **[!UICONTROL Edit the configuration values]** (pencil icon).
+1. On the page, scroll down to the name *Adobe CQ Scene7 Asset MIME type Service* as seen in the following screenshot. To the right of the name, select the **[!UICONTROL Edit the configuration values]** (pencil icon).
 
    ![2019-08-02_16-44-56](assets/2019-08-02_16-44-56.png)
 
@@ -431,7 +431,7 @@ You can add custom MIME types for unsupported formats in Experience Manager Asse
 
    ![2019-08-02_16-27-27](assets/2019-08-02_16-27-27.png)
 
-1. Type `DWG=image/vnd.dwg` in the empty text field that you just added.
+1. Type `DWG=image/vnd.dwg` in the text field you added.
 
    The example `DWG=image/vnd.dwg` is for demonstration purposes only. The MIME type that you add here can be any other unsupported format.
 
@@ -450,11 +450,11 @@ You can add custom MIME types for unsupported formats in Experience Manager Asse
 
    `conf/global/settings/cloudconfigs/dmscene7/jcr:content/mimeTypes`
 
-1. Drag the mime type `image_vnd.dwg` and drop it directly above `image_` in the tree as seen in the following screenshot.
+1. Drag the mime type `image_vnd.dwg` and drop it above `image_` in the tree shown in the screenshot.
 
    ![crxdelite_cqdoc-14627](assets/crxdelite_cqdoc-14627.png)
 
-1. With the mime type `image_vnd.dwg` still selected, from the **[!UICONTROL Properties]** tab, in the **[!UICONTROL enabled]** row, under the **[!UICONTROL Value]** column header, double-select the value to open the **[!UICONTROL Value]** drop-down list.
+1. With the mime type `image_vnd.dwg` still selected, from the **[!UICONTROL Properties]** tab, in the **[!UICONTROL enabled]** row, under the **[!UICONTROL Value]** column header, double-click the value to open the **[!UICONTROL Value]** drop-down list.
 1. Type `false` in the field (or select **[!UICONTROL false]** from the drop-down list).
 
    ![2019-08-02_16-60-30](assets/2019-08-02_16-60-30.png)
@@ -463,32 +463,32 @@ You can add custom MIME types for unsupported formats in Experience Manager Asse
 
 #### Create batch set presets to auto-generate Image Sets and Spin Sets {#creating-batch-set-presets-to-auto-generate-image-sets-and-spin-sets}
 
-Use batch set presets to automate the creation of image sets or spin sets while assets are uploaded to Dynamic Media.
+To automate the creation of image sets or spin sets while assets are uploaded to Dynamic Media, use batch set presets.
 
-First, define the naming convention for how assets are grouped in a set. Then create a batch set preset that is a uniquely named, self-contained set of instructions. It must define how to construct the set using images that match the defined naming conventions in the preset recipe.
+First, define the naming convention for how assets are grouped in a set. Then create a batch set preset that is a uniquely named, independent set of instructions. It must define how to construct the set using images that match the defined naming conventions in the preset recipe.
 
 When you upload files, Dynamic Media automatically creates a set with all files that match the defined naming convention in the active presets.
 
 ##### Configure default naming
 
-Create a default naming convention that is used in any batch set preset recipe. The default naming convention selected in the batch set preset definition is likely all that is needed by your company to batch-generate sets. A batch set preset is created to use the default naming convention that you define. You are able to create as many Batch Set presets with alternate, custom naming conventions needed for a particular set of content in cases where there is an exception to the company-defined default naming.
+Create a default naming convention that is used in any batch set preset recipe. The default naming convention selected in the batch set preset definition suffices for your company to batch-generate sets. A batch set preset is created to use the default naming convention that you define. Create as many Batch Set presets with custom naming conventions as needed when they differ from the company-defined default.
 
-While setting up a default naming convention is not required to use batch set preset functionality, best practice recommends that you use the default naming convention. It lets you define as many elements of your naming convention that you want grouped in a set so you can streamline batch set creation.
+While setting up a default naming convention is not required to use batch set preset functionality, it is recommended that you use the default naming convention. It lets you define as many elements of your naming convention as you want to group in a set so you can streamline batch set creation.
 
 As an alternative, you can use **[!UICONTROL View Code]** with no form fields available. In this view, you create your naming convention definitions entirely using regular expressions.
 
-Two elements are available for definition, Match and Base Name. These fields let you define all elements of a naming convention and identify the part of the convention used to name the set in which they are contained. A company's individual naming convention often uses one or more lines of definition for each of these elements. You can use as many lines for your unique definition and group them into distinct elements, such as for Main Image, Color element, Alternate View element, and Swatch element.
+Two elements are available for definition, Match and Base Name. These fields let you define all elements of a naming convention. They also identify the part of the convention used to name the set containing them. A company's individual naming convention often uses one or more lines of definition for each of these elements. Use as many lines as needed to group definitions into elements, such as Main Image, Color, Alternate View, or Swatch.
 
 **To configure default naming:**
 
 1. Open the [Dynamic Media Classic desktop application](https://experienceleague.adobe.com/docs/dynamic-media-classic/using/getting-started/signing-out.html#getting-started), then sign in to your account.
 
-   Your credentials and sign-in details were provided by Adobe at the time of provisioning. If you do not have this information, contact Adobe Customer Support.
+   Adobe provided your credentials and sign-in details at the time of provisioning. If you do not have this information, contact Adobe Customer Support.
 
 1. On the navigation bar near the top of the page, navigate to **[!UICONTROL Setup]** > **[!UICONTROL Application Setup]** > **[!UICONTROL Batch Set Presets]** > **[!UICONTROL Default Naming]**.
 1. Select **[!UICONTROL View Form]** or **[!UICONTROL View Code]** to specify how you want to view and enter information about each element.
 
-   You can select the **[!UICONTROL View Code]** check box to view the regular expression value building alongside your form selections. You are able to enter or alter these values to help define the elements of the naming convention, if the form view limits you for any reason. If your values are unable to be parsed in the form view, the form fields become inactive.
+   You can select the **[!UICONTROL View Code]** check box to view the regular expression value building alongside your form selections. You can enter or alter these values to help define the elements of the naming convention, if the form view limits you for any reason. If your values are unable to be parsed in the form view, the form fields become inactive.
 
    >[!NOTE]
    >
@@ -509,7 +509,7 @@ Two elements are available for definition, Match and Base Name. These fields let
 
 Dynamic Media uses batch set presets to organize assets into sets of images (alternate images, color options, 360 spin) for display in viewers. The batch set presets automatically run alongside the asset upload processes in Dynamic Media.
 
-You can create, edit, and manage your batch set presets. There are two forms of batch set preset definitions: one for a default naming convention that you can set up, and one for custom-naming conventions that you create on the fly.
+You can create, edit, and manage your batch set presets. There are two forms of batch set preset definitions: one for a default naming convention that you can set up, and one for custom-naming conventions that you create dynamically.
 
 You can use either the form field method to define a batch set preset or the code method, which lets you use regular expressions. As in Default Naming, you can choose View Code at the same time you are defining in the Form View and use regular expressions to build your definitions. Alternately, you can uncheck either view to use one or the other exclusively.
 
@@ -517,7 +517,7 @@ You can use either the form field method to define a batch set preset or the cod
 
 1. Open the [Dynamic Media Classic desktop application](https://experienceleague.adobe.com/docs/dynamic-media-classic/using/getting-started/signing-out.html#getting-started), then sign in to your account.
 
-   Your credentials and sign-in details were provided by Adobe at the time of provisioning. If you do not have this information, contact Adobe Customer Support.
+   Adobe provided your credentials and sign-in details at the time of provisioning. If you do not have this information, contact Adobe Customer Support.
 
 1. On the navigation bar near the top of the page, navigate to **[!UICONTROL Setup]** > **[!UICONTROL Application Setup]** > **[!UICONTROL Batch Set Presets]** > **[!UICONTROL Batch Set Preset]**.
 
@@ -547,7 +547,7 @@ You can use either the form field method to define a batch set preset or the cod
 
 ##### Create a Batch Set Preset for the auto-generation of a 2D Spin Set
 
-You can use the Batch Set Type **[!UICONTROL Multi-Axis Spin Set]** to create a recipe that automates the generation of 2D Spin Sets. The grouping of images uses Row and Column regular expressions so that the image assets are properly aligned in the corresponding location in the multi-dimensional array. There is no minimum or maximum number of rows or columns that you must have in a multi-axis spin set.
+You can use the Batch Set Type **[!UICONTROL Multi-Axis Spin Set]** to create a recipe that automates the generation of 2D Spin Sets. The grouping of images uses Row and Column regular expressions to align image assets in the multi-dimensional array. There is no minimum or maximum number of rows or columns that you must have in a multi-axis spin set.
 
 As an example, suppose you want to create a multi-axis spin set named `spin-2dspin`. You have a set of spin set images that contain three rows, with 12 images per row. The images are named as follows:
 
@@ -567,13 +567,13 @@ With this information, your Batch Set Type recipe can be created as follows:
 
 Grouping for the shared asset name part of the spin set is added to the **[!UICONTROL Match]** field (as highlighted). The variable part of the asset name containing the row and column is added to the **[!UICONTROL Row]** and **[!UICONTROL Column]** fields, respectively.
 
-When the Spin Set is uploaded and published, you would activate the name of the 2D Spin Set recipe that is listed under **[!UICONTROL Batch Set Presets]** in the **[!UICONTROL Upload Job Options]** dialog box.
+When the Spin Set is uploaded and published, activate the name of the 2D Spin Set recipe listed under **[!UICONTROL Batch Set Presets]** in the **[!UICONTROL Upload Job Options]** dialog box.
 
 **To create a Batch Set Preset for the auto-generation of a 2D Spin Set:**
 
 1. Open the [Dynamic Media Classic desktop application](https://experienceleague.adobe.com/docs/dynamic-media-classic/using/getting-started/signing-out.html#getting-started), then sign in to your account.
 
-   Your credentials and sign-in details were provided by Adobe at the time of provisioning. If you do not have this information, contact Adobe Customer Support.
+   Adobe provided your credentials and sign-in details at the time of provisioning. If you do not have this information, contact Adobe Customer Support.
 
 1. On the navigation bar near the top of the page, navigate to **[!UICONTROL Setup]** > **[!UICONTROL Application Setup]** > **[!UICONTROL Batch Set Presets]** > **[!UICONTROL Batch Set Preset]**.
 
@@ -627,9 +627,9 @@ When the Spin Set is uploaded and published, you would activate the name of the 
 
    Activating the preset ensures that when you upload assets to Dynamic Media, the batch set preset is applied to generate the set.
 
-### (Optional) Tune the performance of Dynamic Media - Scene7 mode {#optional-tuning-the-performance-of-dynamic-media-scene-mode}
+### (Optional) Optimize the performance of Dynamic Media - Scene7 mode {#optional-tuning-the-performance-of-dynamic-media-scene-mode}
 
-To keep Dynamic Media - Scene7 mode running smoothly, Adobe recommends the following synchronization performance/scalability fine-tuning tips:
+To keep Dynamic Media - Scene7 mode running efficiently, Adobe recommends the following synchronization performance/scalability fine-tuning recommendations:
 
 * Updating the predefined Job parameters for processing of different file formats.
 * Updating the predefined Granite workflow (video assets) queue worker threads.
@@ -688,7 +688,7 @@ By default, the maximum number of parallel jobs depends on the number of availab
 
 #### Update the Granite workflow queue {#updating-the-granite-workflow-queue}
 
-The Granite Workflow queue is used for non-transient workflows. In Dynamic Media, it used to process video with the **[!UICONTROL Dynamic Media Encode Video]** workflow.
+The Granite Workflow queue is used for non-transient workflows. In Dynamic Media, it is used to process video with the **[!UICONTROL Dynamic Media Encode Video]** workflow.
 
 **To update the Granite workflow queue:**
 
@@ -708,7 +708,7 @@ The Granite Workflow queue is used for non-transient workflows. In Dynamic Media
 
 #### Update the Dynamic Media Classic upload connection {#updating-the-scene-upload-connection}
 
-The Scene7 Upload Connection setting synchronizes Experience Manager assets to Dynamic Media Classic servers.
+The Scene7 Upload Connection setting synchronizes Experience Manager Assets to Dynamic Media Classic servers.
 
 **To update the Dynamic Media Classic upload connection:**
 
@@ -717,7 +717,7 @@ The Scene7 Upload Connection setting synchronizes Experience Manager assets to D
 
    The **[!UICONTROL Number of connections]** setting controls the maximum number of HTTP connections allowed for Experience Manager to Dynamic Media upload; typically, the predefined value of ten connections is sufficient.
 
-   The **[!UICONTROL Active job timeout]** setting determines the wait time for uploaded Dynamic Media assets to be published in delivery server. This value is 2100 seconds (35 minutes) by default.
+   The **[!UICONTROL Active job timeout]** setting determines the wait time for uploaded Dynamic Media Assets to be published on a delivery server. This value is 2100 seconds (35 minutes) by default.
 
    For most use cases, the setting of 2100 is sufficient.
 
@@ -725,11 +725,11 @@ The Scene7 Upload Connection setting synchronizes Experience Manager assets to D
 
 1. Select **[!UICONTROL Save]**.
 
-### (Optional) Filter assets for replication {#optional-filtering-assets-for-replication}
+### (Optional) Filter Assets for replication {#optional-filtering-assets-for-replication}
 
 In non-Dynamic Media deployments, you replicate *all* assets (both images and video) from your Experience Manager author environment to the Experience Manager Publish node. This workflow is necessary because the Experience Manager Publish servers also deliver the assets.
 
-However, in Dynamic Media deployments, because assets are delivered by way of the Cloud Service, there is no need to replicate those same assets to Experience Manager publish nodes. Such a "hybrid publishing" workflow avoids extra storage costs and longer processing times to replicate assets. Other content, such as Site pages, continue to be served from the Experience Manager publish nodes.
+However, in Dynamic Media deployments, because the Cloud Service delivers assets, there is no need to replicate those same assets to Experience Manager publish nodes. Such a "hybrid publishing" workflow reduces extra storage costs and longer processing times to replicate assets. Other content, such as Site pages, continue to be served from the Experience Manager publish nodes.
 
 The filters provide a way for you to *exclude* assets from being replicated to the Experience Manager publish node.
 
@@ -765,7 +765,7 @@ If you use Dynamic Media for imaging, or video, or both, you can use the default
 
    To have this filter apply to all images, regardless of their format, set the value to `image/*` where `*` is a regular expression that is applied to all images of any format.
 
-   To have the filter apply only to images of the type JPEG, enter a value of `image/jpeg`.
+   To have the filter apply to JPEG images only, enter a value of `image/jpeg`.
 
 1. Define what renditions you want to include or exclude from replication.
 
@@ -783,4 +783,4 @@ If you use Dynamic Media for imaging, or video, or both, you can use the default
 
    ![chlimage_1-4](assets/chlimage_1-4.png)
 
-   If you only wanted to replicate the original, then you would enter `+original`.
+   If you want to replicate the original only, enter `+original`.
