@@ -63,7 +63,7 @@ Dynamic Media-Hybrid must be enabled and configured for use. Depending on your u
 
 >[!NOTE]
 >
->If you intend to configure and run Dynamic Media in Scene7 run mode, see [Configure Dynamic Media - Scene7 mode](/help/assets/config-dms7.md).
+>If you intend to configure and run Dynamic Media in Scene7 run mode, see [Configure Dynamic Media—Scene7 mode](/help/assets/config-dms7.md).
 >
 >If you intend to configure and run Dynamic Media in hybrid run mode, follow the instructions on this page.
 
@@ -71,7 +71,7 @@ Learn more about working with [video](/help/assets/video.md) in Dynamic Media.
 
 >[!NOTE]
 >
->If you use Adobe Experience Manager set up for different environments, such as one for development, staging, and live production, configure Dynamic Media Cloud Services for each environment.
+>If you use Adobe Experience Manager for different environments, configure Dynamic Media Cloud Services for each.
 
 >[!NOTE]
 >
@@ -82,7 +82,7 @@ Learn more about working with [video](/help/assets/video.md) in Dynamic Media.
 >
 >They are documented in [Monitor and maintain your Experience Manager instance](/help/sites-deploying/monitoring-and-maintaining.md).
 
-Hybrid publishing and delivery is a core feature of the Dynamic Media addition to Adobe Experience Manager. Hybrid publishing lets you deliver Dynamic Media assets, such as images, sets, and video, from the cloud instead of from the Experience Manager publish nodes.
+Hybrid publishing and delivery is a core feature of the Dynamic Media addition to Adobe Experience Manager. Hybrid publishing lets you deliver Dynamic Media assets from the cloud instead of from the Experience Manager publish nodes.
 
 Other content, such as Dynamic Media viewers, Site pages, and static content continue to be served from the Experience Manager publish nodes.
 
@@ -177,18 +177,18 @@ You can choose to implement Dynamic Media only for imaging, only for video, or f
 
 ## Enable Dynamic Media {#enabling-dynamic-media}
 
-[Dynamic Media](https://business.adobe.com/products/experience-manager/assets/dynamic-media.html) is disabled by default. To take advantage of Dynamic Media features, you must enable Dynamic Media by using the `dynamicmedia` run mode as you would, for example, `publish` run mode. Before enabling, make sure to review the [technical requirements](/help/sites-deploying/technical-requirements.md#requirements-for-aem-dynamic-media-add-on).
+Adobe disables [Dynamic Media](https://business.adobe.com/products/experience-manager/assets/dynamic-media.html) by default. To take advantage of Dynamic Media features, enable Dynamic Media by using the `dynamicmedia` run mode as you do, for example, `publish` run mode. Before enabling, make sure to review the [technical requirements](/help/sites-deploying/technical-requirements.md#requirements-for-aem-dynamic-media-add-on).
 
 >[!NOTE]
 >
 >Enabling Dynamic Media via the run mode replaces the functionality in Experience Manager 6.1 and Experience Manager 6.0 where you enabled Dynamic Media by setting the `dynamicMediaEnabled` flag to **[!UICONTROL true]**. This flag has no functionality in Experience Manager 6.2 and later. In addition, you do not need to restart the quickstart to enable Dynamic Media.
 
-By enabling Dynamic Media, the Dynamic Media features are available in the UI and every uploaded image asset receives a *cqdam.pyramid.tiff* rendition that is used for fast delivery of dynamic image renditions. Those PTIFFs have significant advantages such as the following:
+When you enable Dynamic Media, the Dynamic Media features are available in the UI and every uploaded image asset receives a *cqdam.pyramid.tiff* rendition that is used for efficient delivery of dynamic image renditions. Those PTIFFs have significant advantages such as the following:
 
-* The ability to manage only a single primary source image and generate infinite renditions on-the-fly without any additional storage.
+* The ability to manage only a single primary source image and generate many renditions automatically without any additional storage.
 * The ability to use interactive visualization such as zoom, pan, and spin.
 
-If you want to use Dynamic Media Classic in Experience Manager, do not enable Dynamic Media unless you are using a [specific scenario](/help/sites-administering/scene7.md#aem-scene-integration-versus-dynamic-media). Dynamic Media is disabled unless you enable Dynamic Media by way of the run mode.
+If you want to use Dynamic Media Classic in Experience Manager, enable Dynamic Media only if you are using a [specific scenario](/help/sites-administering/scene7.md#aem-scene-integration-versus-dynamic-media). Dynamic Media is disabled unless you enable Dynamic Media by way of the run mode.
 
 To enable Dynamic Media, you must enable the Dynamic Media run mode either from the command line or from the quickstart file name.
 
@@ -242,11 +242,11 @@ In an Experience Manager QuickStart WAR deployment, the port number and context 
 
 >[!NOTE]
 >
->In an [Experience Manager Quickstart stand-alone deployment](/help/sites-deploying/deploy.md), a **self-domain** generally does not need to be configured because the port number and context path can be auto-configured. However, if all network interfaces are turned off, you must configure the **self-domain**.
+>In an [Experience Manager Quickstart stand-alone deployment](/help/sites-deploying/deploy.md), a **self-domain** does not need to be configured because the port number and context path are auto-configured. However, if all network interfaces are turned off, you must configure the **self-domain**.
 
 ## Disable Dynamic Media  {#disabling-dynamic-media}
 
-Dynamic Media is not enabled by default. However, if you have previously enabled Dynamic Media, you can turn it off later.
+Adobe does not enable Dynamic Media by default. However, if you have previously enabled Dynamic Media, you can turn it off later.
 
 To disable Dynamic Media after you have enabled it, you remove the `-r dynamicmedia` run mode flag.
 
@@ -271,14 +271,14 @@ To disable Dynamic Media after you have enabled it, you remove the `-r dynamicme
 
 ## Configure image replication {#configuring-image-replication}
 
-Dynamic Media image delivery works by publishing image assets, including video thumbnails, from Experience Manager Author and replicating them to Adobe's on-demand replication service (the Replication Service URL). Assets are then delivered by way of the on-demand image delivery service (the Image Service URL).
+Dynamic Media image delivery works by publishing image assets, including video thumbnails, from Experience Manager Author and replicating them to Adobe's on-demand replication service (the Replication Service URL). The on-demand image delivery service (the Image Service URL) delivers assets.
 
 Do the following:
 
 1. [Set up authentication](#setting-up-authentication).
 1. [Configure the replication agent](#configuring-the-replication-agent).
 
-The Replication Agent publishes Dynamic Media assets such as images, video metadata, and sets to the Adobe-hosted Image Service. The Replication Agent is not enabled by default.
+The Replication Agent publishes Dynamic Media assets such as images, video metadata, and sets to the Adobe-hosted Image Service. Adobe does not enable the Replication Agent by default.
 
 After you have configured the replication agent, you must [validate and test that it has been successfully set up](#validating-the-replication-agent-for-dynamic-media). This section describes these procedures.
 
@@ -286,7 +286,7 @@ After you have configured the replication agent, you must [validate and test tha
 >
 >The default memory limit for PTIFF creation is 3 GB across all workflows. For example, you can process one image that requires 3 GB of memory while other workflows are paused, or you can process 10 images in parallel that require 300 MB of memory each.
 >
->The memory limit is configurable and fits the system resource availability and the type of image content being processed. If you have many large assets and have enough memory on the system, you can increase this limit to ensure that the images are processed in parallel.
+>The memory limit is configurable and fits the system resource availability and the type of image content being processed. To ensure images are processed in parallel when you have many large assets and enough system memory, increase this limit.
 >
 >An image that requires more than the maximum memory limit is rejected.
 >
@@ -320,7 +320,7 @@ Set up replication authentication on author so you can replicate images to the D
 
 1. On the **[!UICONTROL Edit User Settings For dynamic-media-replication]** page, expand the **Add Private Key from KeyStore file** area and add the following (see the images that follow):
 
-    * In the **[!UICONTROL New Alias]** field, enter the name of an alias that you want to use later in the replication configuration. For example, you could use `replication` as an alias.
+    * In the **[!UICONTROL New Alias]** field, enter the name of an alias that you want to use later in the replication configuration. For example, use `replication` as an alias.
     * Select **[!UICONTROL KeyStore File]**. Navigate to the KeyStore file provided to you by Adobe, select it, then select **[!UICONTROL Open]**.
     * In the **[!UICONTROL KeyStore File Password]** field, enter the KeyStore File password. This password is **not** the KeyStore password that you created in Step 5 but is the KeyStore File password Adobe provides in the Welcome email sent to you during provisioning. Contact Adobe Customer Support if you did not receive a KeyStore File password.
     * In the **[!UICONTROL Private Key Password]** field, enter the private key password (can be the same private key password provided in the previous step). Adobe provides the private key password in the Welcome email sent to you during provisioning. Contact Adobe Customer Support if you did not receive a private key password.
@@ -341,9 +341,9 @@ Set up replication authentication on author so you can replicate images to the D
 
     * **[!UICONTROL Enabled]** - Select this check box to enable the replication agent.
     * **[!UICONTROL Region]** - Set to the appropriate region: North America, Europe, or Asia
-    * **[!UICONTROL Tenant ID]** - This value is the name of your company/tenant that is publishing to the Replication Service. This value is the Tenant ID that Adobe provides in the Welcome email sent to you during provisioning. If you did not receive this information, contact Adobe Customer Support.
+    * **[!UICONTROL Tenant ID]** - This value is the name of your organization/tenant that is publishing to the Replication Service. This value is the Tenant ID that Adobe provides in the Welcome email sent to you during provisioning. If you did not receive this information, contact Adobe Customer Support.
     * **[!UICONTROL Key Store Alias]** - This value is the same as the **New Alias** value set when generating the key in [Setting Up Authentication](#setting-up-authentication); for example, `replication`. (See step 7 in [Setting Up Authentication](#setting-up-authentication).)
-    * **[!UICONTROL Key Store Password]** - The KeyStore password that was created when you tapped **[!UICONTROL Create KeyStore]**. Adobe does not provide this password. See step 5 of [Setting up Authentication](#setting-up-authentication).
+    * **[!UICONTROL Key Store Password]** - The KeyStore password that was created when you selected **[!UICONTROL Create KeyStore]**. Adobe does not provide this password. See step 5 of [Setting up Authentication](#setting-up-authentication).
 
    The following image shows the replication agent with sample data:
 
@@ -373,19 +373,19 @@ Replication test succeeded
 
 >[!NOTE]
 >
->You can also check by doing one of the following:
+>You can also verify by performing one of the following:
 >
->* Check the replication logs to make sure that the asset is replicated.
+>* To ensure the asset is replicated, check the replication logs.
 >* Publish an image. Select the image and select **[!UICONTROL Viewers]** in drop-down menu, then select a viewer preset. Select **[!UICONTROL URL]**. To verify that you can see the image, copy and paste the URL path in the browser.
 >
 
 ### Troubleshoot authentication {#troubleshooting-authentication}
 
-When setting up authentication, here are some issues you can run into with their solutions. Before checking for these issues, make sure you have set up replication.
+When setting up authentication, here are some issues you can encounter and their resolutions. Before checking for these issues, make sure you have set up replication.
 
 #### Problem: HTTP Status Code 401 with Message - Authorization Required {#problem-http-status-code-with-message-authorization-required}
 
-This issue can be caused by a failure to set up the KeyStore for `dynamic-media-replication` user.
+A failure to set up the KeyStore for the `dynamic-media-replication` user causes this issue.
 
 ```shell
 Replication test to s7delivery:https://s7bern.macromedia.com:8580/is-publish/
@@ -428,7 +428,7 @@ Check the password. The password saved in the replication agent is not the same 
 
 #### Problem: InvalidAlgorithmParameterException {#problem-invalidalgorithmparameterexception}
 
-This issue is caused by a configuration error in your Experience Manager Author instance. The Java&trade; process on the Author is not getting the correct `javax.net.ssl.trustStore`. You see this error in the replication log:
+This issue is caused by a configuration error in your Experience Manager Author instance. The Java&trade; process on the Author is not getting the correct `javax.net.ssl.trustStore` . You see this error in the replication log:
 
 ```shell
 14.04.2016 09:37:43 - Transfer failed for ReplicationAction{type=TEST, path[0]='/content/dam', time=1460651862089, userId='admin', revision='null'}. java.io.IOException: Failed to execute request 'https://<localhost>:8580/is-publish/publish-receiver?Cmd=Test&RootId=rbrough-osx2': java.lang.RuntimeException: Unexpected error: java.security.InvalidAlgorithmParameterException: the trustAnchors parameter must be non-empty
@@ -449,7 +449,7 @@ Make sure that the Java&trade; process on the Experience Manager Author has the 
 
 #### Problem: KeyStore is either not set up or it is not initialized {#problem-keystore-is-either-not-set-up-or-it-is-not-initialized}
 
-This issue is likely caused by a hot fix, or a feature pack overwriting the dynamic-media-user or keystore node.
+A hot fix or a feature pack overwriting the dynamic-media-user or keystore node causes this issue.
 
 Replication log example:
 
@@ -479,9 +479,9 @@ Replication test to s7delivery:https://replicate-na.assetsadobe.com/is-publish
 
 #### Problem: Publish Agent is using SSL instead of OAuth {#problem-publish-agent-is-using-ssl-instead-of-oauth}
 
-This issue is likely caused by a hot fix or a feature pack that did not install correctly or overwrote the settings.
+A hot fix or a feature pack that did not install correctly or overwrote the settings causes this issue.
 
-Replicate log example:
+Replication log example:
 
 ```shell
 01.08.2016 18:42:59 - Transferring content for ReplicationAction{type=TEST, path[0]='/content/dam', time=1470073379634, userId='admin', revision='null'}
@@ -521,7 +521,7 @@ Be sure you have already done the following before beginning this test:
 **To test your configuration:**
 
 1. Upload an image asset. (In Assets, navigate to **[!UICONTROL Create]** > **[!UICONTROL Files]** and select the file.)
-1. Wait for the workflow to finish.
+1. To finish the workflow, wait.
 1. Publish the image asset. (Select the asset and select **[!UICONTROL Quick Publish]**.)
 1. Navigate to the renditions for that image by opening the image, and tapping **[!UICONTROL Renditions]**.
 
@@ -541,7 +541,7 @@ As part of the configuration, you must enter a registration ID, video service UR
 
 >[!NOTE]
 >
->Before setting up Dynamic Media Cloud Services, be sure to have your publish instance set up. You must also have replication set up before configuring Dynamic Media Cloud Services.
+>Before setting up Dynamic Media Cloud Services, be sure to have your publish instance set up. Set up replication before configuring Dynamic Media Cloud Services.
 
 **To configure Dynamic Media Cloud Services:**
 
@@ -561,7 +561,7 @@ As part of the configuration, you must enter a registration ID, video service UR
 
 You can configure video reporting across multiple installations of Experience Manager using Dynamic Media Hybrid.
 
-**When to use:** At the time you configure Dynamic Media Configuration (Pre 6.3), numerous features are started including video reporting. The configuration creates a report suite in a regional Analytics company. If you configure multiple Author nodes, you create a separate report suite for each one. As a result, reporting data is inconsistent among installations. Furthermore, if each Author node refers to the same Hybrid Publish server, the last Author installation changes the destination report suite for all video reporting. This issue overloads the Analytics system with too many report suites.
+**When to use:** When you configure Dynamic Media Configuration (Pre 6.3), numerous features are started including video reporting. The configuration creates a report suite in a regional Analytics company. If you configure multiple Author nodes, you create a separate report suite for each one. As a result, reporting data is inconsistent among installations. Furthermore, if each Author node refers to the same Hybrid Publish server, the last Author installation changes the destination report suite for all video reporting. This issue overloads the Analytics system with too many report suites.
 
 **Get started:** Configure video reporting by completing the following three tasks.
 
@@ -576,7 +576,7 @@ When you have finished this task, you have a package file that contains the Vide
 1. If you have not already done so, configure Dynamic Media Configuration (Pre 6.3).
 1. (Optional) View and copy the Report Suite ID (you must have access to the JCR). While having the Report Suite ID is not required, it makes validation easier.
 1. Create a package using Package Manager.
-1. Edit the package to include a filter.
+1. To include a filter, edit the package.
 
    In Experience Manager: `/conf/global/settings/dam/dm/presets/analytics/jcr:content/userdata`
 
@@ -600,7 +600,7 @@ Make sure that the Video Analytics preset package from the first Author node is 
     * **Check the Video Analytics preset by way of the JCR**
       To check the Video Analytics preset by way of the JCR, you must have access to CRXDE Lite.
 
-      Experience Manager - In CRXDE Lite, navigate to `/conf/global/settings/dam/dm/presets/analytics/jcr:content/userdata`
+      Experience Manager — In CRXDE Lite, navigate to `/conf/global/settings/dam/dm/presets/analytics/jcr:content/userdata`
 
       As in `https://localhost:4502/crx/de/index.jsp#/conf/global/settings/dam/dm/presets/analytics/jcr%3Acontent/userdata`
 
@@ -627,7 +627,7 @@ Make sure that the Video Analytics preset package from the first Author node is 
 
       `https://localhost:4502/mnt/overlay/dam/gui/content/s7dam/videoreports/videoreport.html`
 
-      If you see the following error message, the report suite is available, but unpopulated. This error is correct--and desired--in a new installation before the system collects any data.
+      If you see the following error message, the report suite is available, but unpopulated. This error is correct—and desired—in a new installation before the system collects any data.
 
    ![screen_shot_2018-05-23at52254pm](assets/screen_shot_2018-05-23at52254pm.png)
 
@@ -643,13 +643,13 @@ Make sure that the Video Analytics preset package from the first Author node is 
 
 ### Troubleshoot the video reporting configuration {#troubleshooting-the-video-reporting-configuration}
 
-* During installation, sometimes connections to the Analytics API server times out. The installation retries the connection 20 times, but it still fails. When this situation occurs, the log file records multiple errors. Search for `SiteCatalystReportService`.
+* During installation, sometimes connections to the Analytics API server time out. The installation retries the connection 20 times, but it still fails. When this situation occurs, the log file records multiple errors. Search for `SiteCatalystReportService`.
 * Not installing the Analytics Preset package first can cause the creation of a new report suite.
 * Upgrading from Experience Manager 6.3 to Experience Manager 6.4 or Experience Manager 6.4.1, then configuring Dynamic Media Configuration (Pre 6.3), still creates a report suite. This issue is known and slated to be fixed for Experience Manager 6.4.2.
 
 ### About the Video Analytics preset {#about-the-video-analytics-preset}
 
-The Video Analytics preset—sometimes known simply as analytics preset--is stored next to the Viewer presets in Dynamic Media. It is basically the same as a Viewer preset but with information used to configure AppMeasurement and Video Heartbeat reporting.
+The Video Analytics preset—known as analytics preset--is stored next to the Viewer presets in Dynamic Media. It is the same as a Viewer preset but with information used to configure Adobe AppMeasurement and Video Heartbeat reporting.
 
 The preset's properties are the following:
 
@@ -677,7 +677,7 @@ Publish your own default catalog settings as part of the setup process through t
 
 ## Replicate viewer presets {#replicating-viewer-presets}
 
-To deliver *an asset with a viewer preset, you must replicate/publish* the viewer preset. (All viewer presets must be activated *and* replicated to obtain the URL or embed code for an asset.
+To deliver an asset with a viewer preset, you must replicate/publish the viewer preset. All viewer presets must be activated and replicated to obtain the URL or embed code for an asset.
 See [Publish viewer presets](/help/assets/managing-viewer-presets.md#publishing-viewer-presets) for more information.
 
 >[!NOTE]
@@ -688,7 +688,7 @@ See [Publish viewer presets](/help/assets/managing-viewer-presets.md#publishing-
 
 In non-Dynamic Media deployments, you replicate *all* assets (both images and video) from your Experience Manager author environment to the Experience Manager publish node. This workflow is necessary because the Experience Manager Publish servers also deliver the assets.
 
-However, in Dynamic Media deployments, because assets are delivered by way of the cloud, there is no need to replicate those same assets to Experience Manager publish nodes. Such a "hybrid publishing" workflow avoids extra storage costs and longer processing times to replicate assets. Other content, such as Dynamic Media viewers, Site pages, and static content continue to be served from the Experience Manager publish nodes.
+However, in Dynamic Media deployments, because the cloud delivers assets, there is no need to replicate those same assets to Experience Manager publish nodes. Such a "hybrid publishing" workflow avoids extra storage costs and longer processing times to replicate assets. Other content, such as Dynamic Media viewers, Site pages, and static content continue to be served from the Experience Manager publish nodes.
 
 Besides replicating the assets, the following non-assets are also replicated:
 
@@ -762,11 +762,11 @@ If you are using Dynamic Media for video-only, follow these steps to set up asse
 1. In the left folder tree, navigate to `/etc/replication/agents.author/publish`
 1. Locate `jcr:content`, right-click it, then select **[!UICONTROL Paste]**.
 
-These steps set up the Experience Manager publish instance to deliver the video poster image and the video metadata required for playback, while the video itself is delivered by the Dynamic Media Cloud Service. The filter also excludes from replication the original video and static thumbnail renditions, which are not needed on the publish instance.
+These steps set up the Experience Manager publish instance to deliver the video poster image and the video metadata required for playback, while the Dynamic Media Cloud Service delivers the video itself. The filter also excludes from replication the original video and static thumbnail renditions, which are not needed on the publish instance.
 
 ### Set up asset filters for imaging in non-production deployments {#setting-up-asset-filters-for-imaging-in-non-production-deployments}
 
-If you are using Dynamic Media for imaging in non-production deployments, follow these steps to set up asset filters for replication:
+To set up asset filters for replication in non-production deployments using Dynamic Media for imaging, follow these steps:
 
 1. In Experience Manager, select the Experience Manager logo to access the global navigation console, then navigate to **[!UICONTROL Tools]** > **[!UICONTROL Deployment]** > **[!UICONTROL Replication]** > **[!UICONTROL Agents on author]**.
 1. On the Agents on author page, select **[!UICONTROL Default Agent (publish)]**.
@@ -789,7 +789,7 @@ These steps set up the Experience Manager publish instance to deliver the images
 >
 >If there are many different filters in an author, each agent needs a different user assigned to it. The granite code enforces one-filter-per-user model. Always have a different user for each filter setup.
 >
->Are you using more than one filter on a server? For example, one filter for replication to publish and a second filter for s7delivery. If so, then you must ensure that these two filters have a different **userId** assigned to them in the `jcr:content` node. See the image that follows:
+>Are you using more than one filter on a server? For example, one filter for replication to publish and a second filter for s7delivery. If so, then you must ensure that these two filters have different **userId**s assigned to them in the `jcr:content` node. See the image that follows:
 
 ![image-2018-01-16-10-26-28-465](assets/image-2018-01-16-10-26-28-465.png)
 
@@ -812,7 +812,7 @@ These steps set up the Experience Manager publish instance to deliver the images
 
    To have this filter apply to all images, regardless of their format, set the value to `image/*` where `*` is a regular expression that is applied to all images of any format.
 
-   To have the filter apply only to images of the type JPEG, enter a value of `image/jpeg`.
+   To have the filter apply to images of the type JPEG only, enter a value of `image/jpeg`.
 
 1. Define what renditions you want to include or exclude from replication.
 
@@ -830,9 +830,9 @@ These steps set up the Experience Manager publish instance to deliver the images
 
    ![chlimage_1-513](assets/chlimage_1-4.png)
 
-   Using the example above, if you only wanted to replicate the PTIFF (Pyramid TIFF), then you would enter `+cqdam,*` which includes all the renditions that start with `cqdam`. In the example, that rendition is `cqdam.pyramid.tiff`.
+   Using the example above, to replicate the PTIFF (Pyramid TIFF), enter `+cqdam,*` which includes all the renditions that start with `cqdam`. In the example, that rendition is `cqdam.pyramid.tiff`.
 
-   If you only wanted to replicate the original, then you would enter `+original`.
+   To replicate the original, enter `+original`.
 
 ## Configuring Dynamic Media Image Server settings {#configuring-dynamic-media-image-server-settings}
 
@@ -840,9 +840,9 @@ Configuring the Dynamic Media Image Server involves editing the Adobe CQ Scene7 
 
 >[!NOTE]
 >
->Dynamic Media works out-of-the-box [after it is enabled](#enabling-dynamic-media). However, you can optionally choose to fine-tune your installation by configuring Dynamic Media Image Server to meet certain specifications or requirements.
+>Dynamic Media works immediately [after it is enabled](#enabling-dynamic-media). However, you can optionally choose to fine-tune your installation by configuring Dynamic Media Image Server to meet certain specifications or requirements.
 
-**Prerequisite** - *Before* you configure Dynamic Media Image Server, ensure that your VM of Windows&reg; includes an installation of the Microsoft&reg; Visual C++ Libraries. The libraries are necessary to run Dynamic Media Image Server. You can [download the Microsoft&reg; Visual C++ 2010 Redistributable Package (x64) here](https://www.microsoft.com/en-us/download/details.aspx?id=26999).
+**Prerequisite** — Ensure your Windows&reg; VM includes the Microsoft&reg; Visual C++ Libraries required to run Dynamic Media Image Server. [Download the Microsoft&reg; Visual C++ 2010 Redistributable Package (x64) here](https://www.microsoft.com/en-us/download/details.aspx?id=26999).
 
 To configure Dynamic Media Image Server settings:
 
@@ -895,11 +895,11 @@ The location of the default manifest configuration is taken from the **[!UICONTR
 
 ![Configure Image Server in CRXDE Lite](assets/configimageservercrxdelite.png)
 
-You can change the values of the properties, as described in the table below, by entering new values.
+Change the property values described in the table below by entering new values.
 
 When you are finished changing the default manifest, in the upper-left corner of the page, select **[!UICONTROL Save All]**.
 
-Be sure you select the **[!UICONTROL Access Control]** tab (to the right of the Properties tab), then set the access control privileges to `jcr:read` for the everyone and dynamic-media-replication users.
+Be sure you select the **[!UICONTROL Access Control]** tab (to the right of the Properties tab), then set the access control privileges to `jcr:read` for the all users and dynamic-media-replication users.
 
 ![Configure Image Server in CRXDE Lite and setting the Access Control tab](assets/configimageservercrxdeliteaccesscontroltab.png)
 
@@ -927,7 +927,7 @@ Adobe's color management uses ICC (International Color Consortium) profiles, a f
 
 You can configure Dynamic Media color management and configure image presets using CMYK, RGB, or Gray output. See [Configuring Image Presets](/help/assets/managing-image-presets.md).
 
-Advanced use cases could use a manual configure `icc=` modifier to explicitly select an output color profile:
+Advanced use cases use a manual configure `icc=` modifier to select an output color profile explicitly:
 
 * `icc` &ndash; [https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/r-icc.html](https://experienceleague.adobe.com/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/r-icc.html)
 
@@ -1215,14 +1215,14 @@ After you install the feature pack, configure the appropriate default color prof
 
 1. Select **[!UICONTROL Save All]**.
 
-For example, you could set the **[!UICONTROL iccprofilergb]** to `sRGB`, and **[!UICONTROL iccprofilecmyk]** to **[!UICONTROL WebCoated]**.
+For example, set the **[!UICONTROL iccprofilergb]** to `sRGB`, and **[!UICONTROL iccprofilecmyk]** to **[!UICONTROL WebCoated]**.
 
-Doing so would do the following:
+Doing so does the following:
 
 * Enables color correction for RGB and CMYK images.
 * RGB images that do not have a color profile are assumed to be in the *sRGB* color space.
 * CMYK images that do not have a color profile are assumed to be in *WebCoated* color space.
-* Dynamic renditions that return RGB output, return it in the *sRGB *color space.
+* Dynamic renditions that return RGB output, return it in the *sRGB* color space.
 * Dynamic renditions that return CMYK output, return it in the *WebCoated* color space.
 
 ## Delivering Assets {#delivering-assets}
