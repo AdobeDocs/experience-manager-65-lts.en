@@ -115,7 +115,7 @@ It is important to identify the number and type of variables properly to associa
 
 There are different ways to identify a set of variables to use for hotspot or image map data.
 
-Sometimes it is enough to consult with IT staff responsible for the existing Quickview implementation. They know what the minimum set of data required to identify Quickview in the system is. However, it is possible to analyze the existing behavior of the front-end code.
+Sometimes it is enough to consult with the IT team responsible for the existing Quickview implementation. They know what the minimum set of data required to identify Quickview in the system is. However, it is possible to analyze the existing behavior of the front-end code.
 
 Most Quickview implementations use the following model:
 
@@ -441,7 +441,7 @@ However, if you are a stand-alone Experience Manager Assets customer you can man
 >
 >This step applies only if you are a standalone Experience Manager Assets customer.
 
-The last step in this process is integrating the carousel banner with an existing Quickview implementation on your website. Every Quickview implementation is unique and a specific approach is needed that involves the assistance of front-end IT staff.
+The last step in this process is integrating the carousel banner with an existing Quickview implementation on your website. Every Quickview implementation is unique and a specific approach is needed that involves the assistance of the front-end IT team.
 
 The existing Quickview implementation normally represents a chain of inter-related actions that happen on the web page in the following order:
 
@@ -471,7 +471,7 @@ The process of constructing the Quickview URL is opposite of the process used fo
 
 See [Identify hotspot and Image Map variables](#identifying-hotspot-and-image-map-variables).
 
-The last step to trigger the Quickview URL and activate the Quickview panel requires the assistance of front-end IT staff from your IT department. They know best how to trigger the Quickview implementation accurately from the proper step. They have a ready-to-use Quickview URL.
+The last step to trigger the Quickview URL and activate the Quickview panel requires the assistance of the front-end IT team from your IT department. They know best how to trigger the Quickview implementation accurately from the proper step. They have a ready-to-use Quickview URL.
 
 ## Create custom pop-ups using Quickview {#using-quickviews-to-create-custom-pop-ups}
 
