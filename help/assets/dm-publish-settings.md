@@ -26,21 +26,21 @@ role_v2:
 ---
 # Configure Dynamic Media Publish Setup for Image Server
 
-Configuring Dynamic Media Publish Setup options are available only if the following are true:
+Dynamic Media Publish Setup options are available only if the following are true:
 
 * You are running Dynamic Media in Scene7 mode. See [Enable Dynamic Media in Scene7 mode](/help/assets/config-dms7.md#enabling-dynamic-media-in-scene-mode).
-* You have an *existing* **[!UICONTROL Dynamic Media Configuration]** (in **[!UICONTROL Cloud Services]**) in Adobe Experience Manager. See [Create a Dynamic Media Configuration in Cloud Services](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services).
-* You are an Experience Manager system administrator with administrator privileges.
+* You have an *existing* **[!UICONTROL Dynamic Media Configuration]** in **[!UICONTROL Cloud Services]** for Adobe Experience Manager. See [Create a Dynamic Media Configuration in Cloud Services](/help/assets/config-dms7.md#configuring-dynamic-media-cloud-services).
+* You are an Experience Manager system administrator with administrative privileges.
 
-Experienced website developers and programmers are intended to use Dynamic Media Publish Setup. Adobe Dynamic Media recommends that users who change publish settings be familiar with Adobe Dynamic Media, HTTP protocol standards and conventions, and basic imaging technology.
+Website developers and programming professionals are intended to use Dynamic Media Publish Setup. Adobe Dynamic Media recommends that users who change publish settings be familiar with Adobe Dynamic Media, HTTP protocol standards and conventions, and basic imaging technology.
 
 The Dynamic Media Publish Setup page establishes default settings that determine how assets are delivered from Adobe Dynamic Media servers to web sites or applications. If no setting is specified, the Adobe Dynamic Media server delivers an asset according to a default setting that was configured on the Dynamic Media Publish Setup page.
 
-See also [Optional - Setup and configuration of Dynamic Media - Scene7 mode settings](/help/assets/config-dms7.md#optional-setup-and-configuration-of-dynamic-media-scene7-mode-settings) for more optional configuration tasks.
+See also [Optional – Setup and configuration of Dynamic Media – Scene7 mode settings](/help/assets/config-dms7.md#optional-setup-and-configuration-of-dynamic-media-scene7-mode-settings) for additional configuration tasks.
 
 >[!NOTE]
 >
->Upgrading from Dynamic Media Classic to Dynamic Media on Adobe Experience Manager? The [General Settings](/help/assets/dm-general-settings.md) page and Publish Setup page in Dynamic Media are pre-populated with the values taken from your Dynamic Media Classic account. The exceptions are all the values that are listed under the **[!UICONTROL Default upload options]** area of the General Settings page. Those values are already in Experience Manager. As such, any changes that you make under **[!UICONTROL Default upload options]**, across any of the five tabs, by way of the Experience Manager user interface, are reflected in Dynamic Media, not in Dynamic Media Classic. All other settings and values in the [General Settings](/help/assets/dm-general-settings.md) page and the Publish Setup page are maintained between Dynamic Media Classic and Dynamic Media on Experience Manager.
+>Upgrading from Dynamic Media Classic to Dynamic Media on Adobe Experience Manager? The [General Settings](/help/assets/dm-general-settings.md) page and Publish Setup page in Dynamic Media are pre-populated with the values taken from your Dynamic Media Classic account. The exceptions are all the values that are listed under the **[!UICONTROL Default upload options]** area of the General Settings page. Those values are already in Experience Manager. Changes you make under **[!UICONTROL Default upload options]** on the five Experience Manager tabs reflect in Dynamic Media, not Dynamic Media Classic. All other settings and values in the [General Settings](/help/assets/dm-general-settings.md) page and the Publish Setup page are maintained between Dynamic Media Classic and Dynamic Media on Experience Manager.
 
 **To configure Dynamic Media Publish Setup Image Server:**
 
@@ -74,7 +74,7 @@ See also [Optional - Setup and configuration of Dynamic Media - Scene7 mode sett
 
 When *Test Image Serving* is set as the publish context, you can set the following security setting:
 
-**[!UICONTROL Client address]** - Lets you specify one or more IP addresses or IP address ranges. When specified, requests to this image catalog that originates from a client at an unlisted IP address is rejected. This rule applies both to delivery of images and rendered images.
+**[!UICONTROL Client address]** - Lets you specify one or more IP addresses or IP address ranges. When specified, requests to this image catalog that originate from a client at an unlisted IP address are rejected. This rule applies both to delivery of images and rendered images.
 
    ![Security tab](/help/assets/assets-dm/dm-ipallowlist.png)<br>*The security tab showing IP "allow" field.*
 
@@ -154,7 +154,7 @@ See also the [IccRenderIntent](https://experienceleague.adobe.com/en/docs/dynami
 
 ## Test assets before making them public {#test-assets-before-making-public}
 
-Secure Testing helps you define a secure test environment and build a robust business-to-business solution, based on a configurable set of IP address and ranges. This functionality lets you match your Adobe Dynamic Media deployments with the architecture of your content management and business system.
+Secure Testing helps you define a secure test environment and build a stable business-to-business solution based on a configurable set of IP addresses and ranges. This functionality lets you match your Adobe Dynamic Media deployments with the architecture of your content management and business system.
 
 With Secure Testing, you can preview the staging version of the website with unpublished content.
 
@@ -162,7 +162,7 @@ If desired, create a staging environment rather than making assets publicly avai
 
 * Preview websites before public launch (staging website).
 * Serve assets that require restricted access, such as eCatalogs that show prices in a B2B web application.
-* Use assets behind a firewall as part of a product information management system, customer service application, training site, and so on.
+* Use assets behind a firewall as part of a product information management system, customer service application, training site, or similar systems.
 
 >[!NOTE]
 >
@@ -170,9 +170,9 @@ If desired, create a staging environment rather than making assets publicly avai
 
 ### How Secure Testing works {#how-test-assets-works}
 
-Most corporations run their Internet behind a firewall. Access to the Internet is possible through certain routes and typically through a limited range of public IP addresses.
+Most corporations protect their Internet networks with a firewall. Access to the Internet is possible through certain routes and typically through a limited range of public IP addresses.
 
-From your corporate network, you can figure out your public IP address using websites like [https://www.whatismyip.com](https://www.whatismyip.com/) or request this information from your corporate IT organization.
+From your corporate network, you can determine your public IP address using websites like [https://www.whatismyip.com](https://www.whatismyip.com/) or request this information from your corporate IT organization.
 
 With Secure Testing, Adobe Dynamic Media establishes a dedicated Image Server for staging environments or internal applications. Any request to this server checks the origin IP address. If the incoming request is not within the approved list of IP addresses, a failure response is returned. The Adobe Dynamic Media Company Administrator configures the approved list of IP addresses for their company's Secure Testing environment.
 
@@ -189,7 +189,7 @@ Secure Testing services currently support the following asset types and function
 * Images.
 * Vignettes (Render Server requests).
 * Customers must explicitly request Render Server support, which is available.
-* Sets, including image sets, eCatalog, render sets, and media sets.
+* Sets, including image, eCatalog, render, and media sets.
 * Standard Adobe Dynamic Media rich media viewers.
 * Adobe Dynamic Media OnDemand JSP pages.
 * Static content, such as PDF files and progressively served videos.
@@ -205,7 +205,7 @@ The following asset types and functionalities are currently not supported:
 
   >[!IMPORTANT]
   >
-  >Starting May 1, 2023, UGC assets in Dynamic Media are available for use up to 60 days from the date of upload. After 60 days, the assets are removed.
+  >Starting May 1, 2023, UGC Assets in Dynamic Media remain available for use 60 days from the date of upload. After 60 days, the assets are removed.
 
   >[!NOTE]
   >
@@ -234,7 +234,7 @@ To ensure that the Secure Testing service works as expected, do the following:
    * To add more IP addresses, repeat the previous three steps.
    * Continue to the next step.
 
-1. In the upper right corner of the Image Server page, select **[!UICONTROL Save]**.
+1. In the upper-right corner of the Image Server page, select **[!UICONTROL Save]**.
 1. Upload the desired images to your Adobe Dynamic Media account.
 
 <!--    See [Upload files](uploading-files.md#uploading_files). -->
@@ -243,7 +243,7 @@ To ensure that the Secure Testing service works as expected, do the following:
 
 <!--    See [Publish files](publishing-files.md#publishing_files). -->
 
-1. Determine the name of your Secure Testing service by going to **[!UICONTROL Tools]** > **[!UICONTROL Assets]** > **[!UICONTROL Dynamic Media General Setting]**.
+1. Determine the name of your Secure Testing service by going to **[!UICONTROL Tools]** > **[!UICONTROL Assets]** > **[!UICONTROL Dynamic Media General Settings]**.
 1. On the **[!UICONTROL Server]** page, find the server name to the right of **[!UICONTROL Published Server Name]**.
 
 Contact Adobe Care if the server name is missing or the URL to the server does not work.
@@ -261,11 +261,11 @@ Perform the following tests:
 
 1. Check whether assets are visible from within your corporate network.
 
-   From within the corporate network identified by the previously defined IP address range, the staging version of the website displays all images, whether marked for publish or not. As such, you can test without accidentally making images available before preview approval or product launch.
+   From within the corporate network identified by the previously defined IP address range, the staging version of the website displays all images, whether marked for publish or not. Therefore, you can test without accidentally making images available before preview approval or product launch.
 
    Confirm that the public version of your site shows published assets as previously experienced with Adobe Dynamic Media.
 
-1. From outside your corporate network, verify that nonpublished assets (that is, unmarked for publish) are protected from third-party access.
+1. From outside your corporate network, verify that unpublished assets (that is, unmarked for publish) are protected from third-party access.
 
    Access your network from outside (such as from your home computer, or over a 4G/5G connection), then verify that the public version of the site shows all published assets but none of the unpublished content.
 
