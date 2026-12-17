@@ -28,7 +28,7 @@ role_v2:
 ---
 # Apply Dynamic Media image presets {#applying-image-presets}
 
-Image presets enable assets to dynamically deliver images at different sizes, in different formats, or with other image properties that are generated dynamically. You can choose a preset when you export images. The preset reformats images to the specifications that your administrator has specified.
+Image presets enable assets to deliver images dynamically in different sizes, formats, or with other dynamically generated image properties. You can choose a preset when you export images. The preset reformats images to the specifications that your administrator has set.
 
 In addition, you can choose an image preset that is responsive (designated by the **[!UICONTROL RESS]** button after you select it).
 
@@ -36,7 +36,7 @@ This section describes how to use image presets. [Administrators can create and 
 
 >[!NOTE]
 >
->Smart imaging works with your existing image presets and uses intelligence at the last millisecond of delivery to further reduce image file size based on browser or network connection speed. See [Smart Imaging](imaging-faq.md) for more information.
+>Smart imaging works with your existing image presets and uses intelligence during delivery to reduce image file size further based on browser or network connection speed. See [Smart Imaging](imaging-faq.md) for more information.
 
 You can apply an image preset to an image anytime you preview it.
 
@@ -58,7 +58,7 @@ You can apply an image preset to an image anytime you preview it.
 
 1. Do any of the following:
 
-    * Select a dynamic rendition so you can preview the image preset.
+    * Select a dynamic rendition to preview the image preset.
     * To display the pop-up, select **[!UICONTROL URL]**, **[!UICONTROL Embed]**, or **[!UICONTROL RESS]**.
 
    >[!NOTE]
