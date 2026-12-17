@@ -26,7 +26,7 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
 ---
-# Embed the Dynamic Media Video, Image viewer, or Dimensional viewer on a web page {#embedding-the-video-or-image-viewer-on-a-web-page}
+# Embed the Dynamic Media Video, Adobe Image Viewer, or Dimensional viewer on a web page {#embedding-the-video-or-image-viewer-on-a-web-page}
 
 Use the **[!UICONTROL Embed Code]** feature when you want to play the video or view an asset embedded on a web page. You copy the embed code to the clipboard so you can paste it in your web pages. Editing of the code is not permitted in the **[!UICONTROL Embed Code]** dialog box.
 
@@ -46,7 +46,7 @@ See [Deliver optimized images for a responsive site](responsive-site.md).
 >
 >See [Publish Image Presets](managing-image-presets.md#publishing-image-presets).
 
-**To embed the Dynamic Media Video, Image viewer, or Dimensional viewer on a web page:**
+**To embed the Dynamic Media Video, Adobe Image Viewer, or Dimensional viewer on a web page:**
 
 1. Navigate to the *published* video or image asset whose embed code you want to copy.
 
@@ -58,14 +58,14 @@ See [Deliver optimized images for a responsive site](responsive-site.md).
 
    See [Publish Image Presets](managing-image-presets.md#publishing-image-presets).
 
-1. In the left rail, select the drop-down menu and select **[!UICONTROL Viewers]**.
-1. In the left rail, select a viewer preset name. The viewer preset is applied to the asset.
+1. In the left navigation, select the drop-down menu and select **[!UICONTROL Viewers]**.
+1. In the left navigation, select a viewer preset name. The viewer preset is applied to the asset.
 1. Select **[!UICONTROL Embed]**.
 1. In the **[!UICONTROL Embed Code]** dialog box, copy the entire code to the clipboard, and then select **[!UICONTROL Close]**.
 1. Paste the embed code into your web pages.
 
-## Using HTTP/2 to deliver your Dynamic Media assets {#using-http-to-deliver-your-dynamic-media-assets}
+## Using HTTP/2 to deliver your Dynamic Media Assets {#using-http-to-deliver-your-dynamic-media-assets}
 
-HTTP/2 is the new, updated web protocol that improves the way browsers and servers communicate. It provides faster transfer of information and reduces the amount of processing power that is needed. Delivery of Dynamic Media assets can now be over HTTP/2 which provides better response and load times.
+HTTP/2 is the new, updated web protocol that improves the way browsers and servers communicate. It provides faster transfer of information and reduces the amount of processing power that is needed. Delivery of Dynamic Media Assets can now be over HTTP/2 which provides better response and load times.
 
 See [HTTP2 Delivery of Content](http2.md) for complete details on getting started using HTTP/2 with your Dynamic Media account.

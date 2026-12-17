@@ -47,18 +47,18 @@ See also [Dynamic Media limitations](/help/assets/limitations.md).
 
 <!-- CQDOC-16069 for paragraph directly below -->
 
-Smart Crop coordinates are aspect ratio dependent. For the various smart crop settings in an Image Profile, if the aspect ratio is the same for the added dimensions in the Image Profile, then the same aspect ratio is sent to Dynamic Media. Adobe recommends that you use the same crop area. Doing so ensures that there is no impact to different dimensions used in the Image Profile.
+Smart Crop coordinates are aspect ratio dependent. For the various smart crop settings in an Image Profile, if the aspect ratio is the same for the added dimensions in the Image Profile, then the same aspect ratio is sent to Dynamic Media. Adobe recommends that you use the same crop area. This ensures that there is no impact on different dimensions used in the Image Profile.
 
-Each Smart Crop generation that you create requires extra processing. For example, adding more than five Smart Crop aspect ratios can result in a slow asset ingestion rate. It also causes an increased load on systems. Because you can apply Smart Crop at the folder level, Adobe recommends that you use it on folders *only* where it is needed.
+Each Smart Crop generation that you create requires extra processing. For example, adding more than five Smart Crop aspect ratios can result in a slow asset ingestion rate. It also increases system resource usage. Because you can apply Smart Crop at the folder level, Adobe recommends that you use it on folders only where it is necessary.
 
 **Guidelines for defining Smart Crop in an Image Profile**
-To keep Smart Crop usage under control, and to optimize for processing time and storage of crops, Adobe recommends the following guidelines and tips:
+To manage Smart Crop usage, and to optimize for processing time and storage of crops, Adobe recommends the following guidelines and tips:
 
-* Image assets that are going to have a smart crop applied to them must be a minimum of 50 x 50 pixels or larger.
+* Image assets that have a smart crop applied to them must be a minimum of 50 x 50 pixels or larger.
 * Ideally, have 10-15 smart crops per image to optimize for screen ratios and processing time.
-* Name smart crops based on crop dimensions, not on end usage. Doing so helps to optimize for duplicates where a single dimension is used on multiple pages.
-* Create page-wise/asset type-wise Image profiles for specific folders and subfolders instead of a common smart crop profile that is applied to all folders or all assets.
-* An Image profile that you apply to subfolders overrides an Image profile that is applied to the folder.
+* Name smart crops based on crop dimensions, not end usage. This helps to optimize for duplicates where a single dimension is used on multiple pages.
+* Create page-wise/asset type-wise Image Profiles for specific folders and subfolders instead of a common smart crop profile that is applied to all folders or all assets.
+* An Image Profile that you apply to subfolders overrides an Image Profile that is applied to the folder.
 * An Image Profile that contains duplicate smart crop dimensions is not permitted.
 * Duplicate named Image Profiles that have smart crop options set are not permitted.
 
@@ -77,11 +77,11 @@ You have two image crop options from which to choose: Pixel Crop or Smart Crop. 
 
 ## Unsharp Mask {#unsharp-mask}
 
-Use **[!UICONTROL Unsharp mask]** to fine-tune a sharpening filter effect on the final downsampled image. You can control the intensity of the effect, radius of the effect (measured in pixels), and a threshold of contrast that is ignored. This effect uses the same options as Adobe Photoshop's *Unsharp Mask* filter.
+Use **[!UICONTROL Unsharp mask]** to fine-tune a sharpening filter effect on the final downsampled image. You can control the intensity of the effect, radius of the effect (measured in pixels), and a threshold of contrast that is ignored. This effect uses the same options as the Adobe Photoshop *Unsharp Mask* filter.
 
 >[!NOTE]
 >
->The unsharp mask is only applied to downscaled renditions within the PTIFF (pyramid tiff) that are downsampled more than 50%. That means the largest-sized renditions within the ptiff are not affected by the unsharp mask whereas smaller-sized renditions such as thumbnails are altered (and show the unsharp mask).
+>The unsharp mask is only applied to downscaled renditions within the PTIFF (pyramid tiff) that are downsampled more than 50%. That means the unsharp mask does not affect the largest-sized renditions within the ptiff, whereas it alters smaller-sized renditions such as thumbnails (and shows the unsharp mask).
 
 In **[!UICONTROL Unsharp Mask]**, you have the following filtering options:
 
@@ -113,7 +113,7 @@ See also [Best Practices for Organizing your Digital Assets for using Processing
 
    ![crop](assets/crop.png)
 
-1. Select **[!UICONTROL Save]**. The newly created profile appears in the list of available profiles.
+1. Select **[!UICONTROL Save]**. The newly-created profile appears in the list of available profiles.
 
 ## Edit or delete Dynamic Media Image Profiles {#editing-or-deleting-image-profiles}
 
@@ -126,15 +126,15 @@ See also [Best Practices for Organizing your Digital Assets for using Processing
 
 ## Apply a Dynamic Media Image Profile to folders {#applying-an-image-profile-to-folders}
 
-When you assign an Image Profile to a folder, any subfolders automatically inherit the profile from its parent folder. This workflow means that you can assign only one Image Profile to a folder. As such, consider carefully the folder structure of where you upload, store, use, and archive assets.
+When you assign an Image Profile to a folder, any subfolders automatically inherit the profile from their parent folder. This workflow means that you can assign only one Image Profile to a folder. Carefully consider the folder structure of where you upload, store, use, and archive assets.
 
-If you assigned a different Image Profile to a folder, the new profile overrides the previous profile. The previously existing folder assets remain unchanged. The new profile is applied on the assets that are added to the folder later.
+If you assigned a different Image Profile to a folder, the new profile overrides the previous profile. The previously existing folder assets remain unchanged. The new profile is applied to the assets that are added to the folder later.
 
-Folders that have a profile assigned to it are indicated in the user interface using the profile name that appears in the card.
+Folders that have a profile assigned to them are indicated in the user interface using the profile name that appears in the card.
 
 <!-- When you add smart crop to an existing Image Profile, you need to re-trigger the [DAM Update Asset workflow](assets-workflow.md) if you want to generate crops for existing assets in your asset repository. -->
 
-You can apply Image Profiles to specific folders or globally to all assets.
+To apply Image Profiles to specific folders or globally to all assets, you can do so.
 
 You can reprocess assets in a folder that already has an existing Image Profile that you later changed. See [Reprocess assets in a folder after you have edited its processing profile](processing-profiles.md#reprocessing-assets).
 
@@ -142,9 +142,9 @@ You can reprocess assets in a folder that already has an existing Image Profile 
 
 You can apply an Image Profile to a folder from within the **[!UICONTROL Tools]** menu or if you are in the folder, from **[!UICONTROL Properties]**. This section describes how to apply Image Profiles to folders both ways.
 
-Folders that have a profile already assigned to it are indicated by the display of the profile's name directly below the folder name.
+The display of the profile's name directly below the folder name indicates folders that have a profile already assigned to them.
 
-You can reprocess assets in a folder that already has an existing video profile that you later changed. See [Reprocess assets in a folder after you have edited its processing profile](processing-profiles.md#reprocessing-assets).
+You can reprocess assets in a folder that already has an existing image profile that you later changed. See [Reprocess assets in a folder after you have edited its processing profile](processing-profiles.md#reprocessing-assets).
 
 #### Apply Dynamic Media Image Profiles to folders from Profiles user interface {#applying-image-profiles-to-folders-from-profiles-user-interface}
 
@@ -153,19 +153,19 @@ You can reprocess assets in a folder that already has an existing video profile 
 
    ![chlimage_1-255](assets/chlimage_1-255.png)
 
-1. Select **[!UICONTROL Apply Processing Profile to Folders]** and select the folder or multiple folders you want to use to receive the newly uploaded assets and select **[!UICONTROL Apply]**. Folders that have a profile already assigned to it are indicated by the display of the profile's name directly below the folder name.
+1. Select **[!UICONTROL Apply Processing Profile to Folders]** and select the folder or multiple folders you want to use to receive the newly uploaded assets and select **[!UICONTROL Apply]**. The display of the profile's name directly below the folder name indicates folders that have a profile already assigned to them.
 
 #### Apply Dynamic Media Image Profiles to folders from Properties {#applying-image-profiles-to-folders-from-properties}
 
-1. Select the Experience League logo and navigate to **[!UICONTROL Assets]**. Then navigate to the parent folder of the folder to which you want to apply an Image Profile.
+1. Select the Adobe Experience Manager logo and navigate to **[!UICONTROL Assets]**. Then navigate to the parent folder of the folder to which you want to apply an Image Profile.
 1. On the folder, select the check mark to select it and then select **[!UICONTROL Properties]**.
-1. Select the **[!UICONTROL Image Profiles]** tab. From the **[!UICONTROL Profile Name]** drop-down list, select the profile, then select **[!UICONTROL Save & Close]**. Folders that have a profile already assigned to it are indicated by the display of the profile's name directly below the folder name.
+1. Select the **[!UICONTROL Image Profiles]** tab. From the **[!UICONTROL Profile Name]** drop-down list, select the profile, then select **[!UICONTROL Save & Close]**. The display of the profile's name directly below the folder name indicates folders that have a profile already assigned to them.
 
    ![chlimage_1-256](assets/chlimage_1-256.png)
 
 ### Apply a Dynamic Media Image Profile globally {#applying-an-image-profile-globally}
 
-In addition to applying a profile to a folder, you can also apply one globally so that any content uploaded into Experience Manager assets in any folder has the selected profile applied.
+In addition to applying a profile to a folder, you can also apply one globally so that any content uploaded into Experience Manager Assets in any folder has the selected profile applied.
 
 You can reprocess assets in a folder that already has an existing video profile that you later changed. See [Reprocessing assets in a folder after you have edited its processing profile](processing-profiles.md#reprocessing-assets).
 
@@ -189,7 +189,7 @@ You can reprocess assets in a folder that already has an existing video profile 
 >
 >* Smart crop is available only in Dynamic Media - Scene7 mode.
 
-You can manually realign or resize the smart crop window of an image to further refine its focal point.
+You can manually realign or resize the smart crop window of an image to refine its focal point further.
 
 After you edit a smart crop and save, the change is propagated everywhere you use the crop for the specific images.
 
@@ -201,7 +201,7 @@ See also [Edit the smart crop or smart swatch of multiple images](#editing-the-s
 
 1. Select the Experience Manager logo and navigate to **[!UICONTROL Assets]**, then to the folder that has a smart crop or smart swatch Image Profile applied to it.
 1. Select the folder so you can open its contents.
-1. Select the image whose smart crop or smart swatch that you want to adjust.
+1. Select the image whose smart crop or smart swatch you want to adjust.
 1. In the toolbar, select **[!UICONTROL Smart Crop]**.
 
    >[!TIP]
@@ -210,8 +210,8 @@ See also [Edit the smart crop or smart swatch of multiple images](#editing-the-s
 
 1. Do any of the following:
 
-    * Near the upper-right corner of the page, drag the slider bar left or right to increase or decrease the image display, respectively.
-    * On the image, drag a corner handle to adjust the size of the viewable area of the crop or swatch.
+    * Near the upper-right corner of the page, drag the slider bar left or right to increase or decrease the image display.
+    * To adjust the size of the viewable area of the crop or swatch, drag a corner handle on the image.
     * On the image, drag the box/swatch to a new location. You can only edit image swatches; color swatches are static.
     * Above the image, select **[!UICONTROL Revert]** to undo all your edits and restore the original crop or swatch.
 
@@ -223,7 +223,7 @@ See also [Edit the smart crop or smart swatch of multiple images](#editing-the-s
 >
 >* Smart crop is available only in Dynamic Media - Scene7 mode.
 
-After you apply an Image Profile &ndash; containing Smart Crop &ndash; to a folder, all images in that folder have a crop applied to them. If desired, you can *manually* realign or resize the smart crop window in multiple images to further refine their focal point.
+After you apply an Image Profile &ndash; containing Smart Crop &ndash; to a folder, all images in that folder have a crop applied to them. Realign or resize the smart crop window in multiple images manually to refine their focal point further.
 
 After you edit a smart crop and save, the change is propagated everywhere you use the crop for the specific images.
 
@@ -242,7 +242,7 @@ Rerun smart crop to generate the additional crops again, if necessary.
 
        ![edit_smart_crops-sliderbar](assets/edit_smart_crops-sliderbar.png)
 
-    * Filter the list of viewable images based on breakpoint names. In the example below, the images are filtered on the breakpoint name "Medium".
+    * Filter the list of viewable images based on breakpoint names. In the example below, the images are filtered on the breakpoint name "Medium."
 
       Near the upper-right corner of the page, from the drop-down list, select a breakpoint name to filter on what images you see. (See the image above.)
 
@@ -250,7 +250,7 @@ Rerun smart crop to generate the additional crops again, if necessary.
 
     * Resize the smart crop box. Do any one of the following:
 
-        * If the image has a smart crop or a smart swatch only, on the image, drag the corner handle of the crop box to adjust the size of the viewable area of the crop.
+        * If the image has a smart crop or a smart swatch only, to adjust the size of the viewable area of the crop, drag the corner handle of the crop box on the image.
         * If the image has both a smart crop and a smart swatch, on the image, drag the corner handle of the crop box to adjust the size of the viewable area of the crop. Or, select the smart swatch below the image (color swatches are static), then drag the corner handle of the crop box to adjust the size of the viewable area of the swatch.
 
        ![Resize the smart crop of an image](assets/edit_smart_crops-resize.png)
@@ -272,11 +272,11 @@ Rerun smart crop to generate the additional crops again, if necessary.
 
 ## Remove a Dynamic Media Image Profile from folders {#removing-an-image-profile-from-folders}
 
-When you remove an Image Profile from a folder, any subfolders automatically inherit the removal of the profile from its parent folder. However, any processing of files that has occurred within the folders remains intact.
+When you remove an Image Profile from a folder, any subfolders automatically inherit the removal of the profile from their parent folder. However, any processing of files that has occurred within the folders remains intact.
 
 You can remove an Image Profile from a folder from within the **[!UICONTROL Tools]** menu or if you are in the folder, from **[!UICONTROL Properties]**. This section describes how to remove Image Profiles from folders both ways.
 
-### Remove Dynamic Media Image Profiles from folders by way of Profiles user interface {#removing-image-profiles-from-folders-via-profiles-user-interface}
+### Remove Dynamic Media Image Profiles from folders using the Profiles user interface {#removing-image-profiles-from-folders-via-profiles-user-interface}
 
 1. Select the Experience Manager logo and navigate to **[!UICONTROL Tools]** > **[!UICONTROL Assets]** > **[!UICONTROL Image Profiles]**.
 1. Select the Image Profile that you want to remove from a folder or multiple folders.
@@ -284,11 +284,11 @@ You can remove an Image Profile from a folder from within the **[!UICONTROL Tool
 
     You can confirm that the Image Profile is no longer applied to a folder because the name no longer appears below the folder name.
 
-### Remove Dynamic Media Image Profiles from folders by way of Properties {#removing-image-profiles-from-folders-via-properties}
+### Remove Dynamic Media Image Profiles from folders using Properties {#removing-image-profiles-from-folders-via-properties}
 
-1. Select the Experience Manager logo and navigate **[!UICONTROL Assets]** and then to the folder that you want to remove an Image Profile from.
+1. Select the Experience Manager logo and navigate to **[!UICONTROL Assets]** and then to the folder that you want to remove an Image Profile from.
 1. On the folder, select the check mark to select it, then select **[!UICONTROL Properties]**.
 1. Select the **[!UICONTROL Image Profiles]** tab.
 1. From the **[!UICONTROL Profile Name]** drop-down list, select **[!UICONTROL None]**, then select **[!UICONTROL Save & Close]**.
 
-    Folders that have a profile already assigned to it are indicated by the display of the profile's name directly below the folder name.
+    The display of the profile's name directly below the folder name indicates folders that have a profile already assigned to them.

@@ -42,7 +42,7 @@ The software serves interactive viewing experiences, including zoom, 360-degree 
 
 ## What you can do with the software {#what-you-can-do-with-dynamic-media}
 
-The software lets you manage your assets before publishing them. How to work with assets in general is covered in detail in [Work with digital assets](manage-assets.md). General topics include uploading, downloading, editing, and publishing assets; viewing and editing properties, and searching for assets.
+The software lets you manage your assets before publishing them. [Work with digital assets](manage-assets.md) covers how to work with assets in general. General topics include uploading, downloading, editing, and publishing assets; viewing and editing properties; and searching for assets.
 
 Dynamic Media-only features include the following:
 
@@ -55,7 +55,7 @@ Dynamic Media-only features include the following:
 
 * [Spin Sets](spin-sets.md)
 * [Video](video.md)
-* [Deliver Dynamic Media assets](delivering-dynamic-media-assets.md)
+* [Deliver Dynamic Media Assets](delivering-dynamic-media-assets.md)
 * [Manage assets](managing-assets.md)
 * [Create custom pop-ups using Quickview](custom-pop-ups.md)
 
@@ -67,7 +67,7 @@ See also [Set up Dynamic Media](administering-dynamic-media.md).
 
 ## Dynamic Media enabled versus Dynamic Media disabled {#dynamic-media-on-versus-dynamic-media-off}
 
-You can tell whether the software is enabled (turned on) by the following characteristics:
+The following characteristics indicate whether the software is enabled (turned on):
 
 * Dynamic renditions are available when downloading or previewing assets.
 * Image sets, spin sets, mixed media sets are available.
@@ -81,7 +81,7 @@ Dynamic renditions such as image and viewer presets (under **[!UICONTROL Dynamic
 
 ![chlimage_1-358](assets/chlimage_1-358.png)
 
-### Image sets, spins sets, mixed media sets {#image-sets-spins-sets-mixed-media-sets}
+### Image sets, spin sets, mixed media sets {#image-sets-spins-sets-mixed-media-sets}
 
 Image sets, spin sets, and mixed media sets are available if the software is enabled.
 
@@ -89,13 +89,13 @@ Image sets, spin sets, and mixed media sets are available if the software is ena
 
 ### PTIFF renditions {#ptiff-renditions}
 
-Dynamic Media-enabled assets include `pyramid.tiffs`.
+Dynamic Media-enabled Assets include `pyramid.tiff`.
 
 ![chlimage_1-360](assets/chlimage_1-360.png)
 
 ### Asset views change {#asset-views-change}
 
-With the software enabled, you can zoom in and out by clicking the `+` and `-` buttons. You can also click to zoom into certain area. Revert brings you to the original version and you can make the image full screen by clicking the diagonal arrows. With the software enabled, it looks like this:
+With the software enabled, you can zoom in and out by clicking the `+` and `-` buttons. You can also click to zoom into a certain area. Revert restores the original version and you can make the image full screen by clicking the diagonal arrows. With the software enabled, the interface appears as follows:
 
 ![chlimage_1-361](assets/chlimage_1-361.png)
 
