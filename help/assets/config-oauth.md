@@ -22,14 +22,14 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
 ---
-# Troubleshooting smart tags for OAuth credentials {#oauth-config}
+# Troubleshoot smart tags for OAuth credentials {#oauth-config}
 
-An open authorization configuration is required to adopt the consent to the [!DNL Adobe Experience Manager] application to interact with Smart Content Services in a secured manner.
+An open authorization configuration is required to grant the consent to the [!DNL Adobe Experience Manager] application to interact with Smart Content Services in a secured manner.
 
 >[!NOTE]
 >
 > You cannot create new JWT credentials from June 2024 onwards. Henceforth, only OAuth Server-to-Server credentials are created.
-> JWT integration continues working till January 2025 only for the existing AMS and on-premise users.
+> JWT integration continues working till January 2025 only for the existing AMS (Adobe Managed Services) and on-premise users.
 
 ## OAuth configuration for the new AMS users {#oauth-config-existing-ams-users}
 
@@ -41,22 +41,22 @@ Refer to [configuration of smart content services](#integrate-adobe-io) for the 
 
 ## OAuth configuration for the existing AMS users {#oauth-config-new-ams-users}
 
-Before performing any of the steps in this methodology, you are required to implement the following:
+Before performing any of the steps in this procedure, you are required to implement the following:
 
 ### Prerequisites {#prereqs-config-oauth-onprem}
 
 An OAuth configuration requires the following prerequisites:
 
-* Create a new OAuth integration in the [Developer Console](https://developer.adobe.com/console/user/servicesandapis). Use the `ClientID`, `ClientSecret`, `OrgID`, and other properties in the steps below:
-* The following files can be found at this path `/apps/system/config in crx/de`:
+* Create a new OAuth integration in the [Developer Console](https://developer.adobe.com/console/user/servicesandapis). Use the `ClientID`, `ClientSecret`, `OrgID`, and other properties in the steps below.
+* The following files can be found at this path `/apps/system/config` in `crx/de`:
    * `com.**adobe**.granite.auth.oauth.accesstoken.provider.<randomnumbers>.config`
    * `com.adobe.granite.auth.ims.impl.IMSAccessTokenRequestCustomizerImpl.<randomnumber>.config`
 
-### OAuth configuration for the existing AMS and On prem users {#steps-config-oauth-onprem}
+### OAuth configuration for the existing AMS and on-prem users {#steps-config-oauth-onprem}
 
-The below steps can be performed by the system admin. AMS customer may reach out to the Adobe representative or submit a support ticket following the [support process](https://experienceleague.adobe.com/?lang=en&support-tab=home#support).
+The system administrator can perform the following steps. AMS customers reach out to the Adobe representative or submit a support ticket following the [support process](https://experienceleague.adobe.com/?lang=en&support-tab=home#support).
 
-1. Add or update the below properties in `com.adobe.granite.auth.oauth.accesstoken.provider.<randomnumbers>.config`:
+1. Add or update the following properties in `com.adobe.granite.auth.oauth.accesstoken.provider.<randomnumbers>.config`:
 
    * `auth.token.provider.authorization.grants="client_credentials"`
    * `auth.token.provider.orgId="<OrgID>"`
@@ -67,7 +67,7 @@ The below steps can be performed by the system admin. AMS customer may reach out
    * Update `auth.access.token.request` to `"https://ims-na1.adobelogin.com/ims/token/v3"`
 1. Rename the file to `com.adobe.granite.auth.oauth.accesstoken.provider-<randomnumber>.config`.
 1. Perform the steps below in `com.adobe.granite.auth.ims.impl.IMSAccessTokenRequestCustomizerImpl.<randomnumber>.config`:
-   * Update the property auth.ims.client.secret with the Client Secret from the new OAuth integration.
+   * Update the property `auth.ims.client.secret` with the Client Secret from the new OAuth integration.
    * Rename the file to `com.adobe.granite.auth.ims.impl.IMSAccessTokenRequestCustomizerImpl-<randomnumber>.config`
 1. Save all the changes in the content repository development console, for example, CRXDE.
 <!--
@@ -138,7 +138,7 @@ A public certificate lets you authenticate your profile on the Adobe Developer C
    >
    >The URL provided as [!UICONTROL Service URL] is not accessible via the browser and generates a 404 error. The configuration works OK with the same value of the [!UICONTROL Service URL] parameter. For the overall service status and maintenance schedule, see [https://status.adobe.com](https://status.adobe.com).
 
-1. Click **[!UICONTROL Download Public Certificate for OAuth Integration]**, and download the public certificate file `AEM-SmartTags.crt`. Moreover, you are no longer required to upload this certificate in Adobe developer console. 
+1. Click **[!UICONTROL Download Public Certificate for OAuth Integration]**, and download the public certificate file `AEM-SmartTags.crt`. Moreover, you are no longer required to upload this certificate in the Adobe Developer Console. 
 
    ![A representation of the settings created for the smart tagging service](assets/smart-tags-download-public-cert1.png)
 
@@ -148,7 +148,7 @@ A public certificate lets you authenticate your profile on the Adobe Developer C
 
 To use Smart Content Service APIs, create an integration in Adobe Developer Console to obtain [!UICONTROL API Key] (generated in [!UICONTROL CLIENT ID] field of Adobe Developer Console integration), [!UICONTROL TECHNICAL ACCOUNT ID], [!UICONTROL ORGANIZATION ID], and [!UICONTROL CLIENT SECRET] for [!UICONTROL Assets Smart Tagging Service Settings] of cloud configuration in [!DNL Experience Manager].
 
-1. Access [https://developer.adobe.com/console/](https://developer.adobe.com/console/) in a browser. Select the appropriate account and verify that the associated organization role is system administrator.
+1. Access [https://developer.adobe.com/console/](https://developer.adobe.com/console/) in a browser. Select the appropriate account and verify that the associated organization role is System Administrator.
 
 1. Create a project with any desired name. Click **[!UICONTROL Add API]**.
 
@@ -158,7 +158,7 @@ To use Smart Content Service APIs, create an integration in Adobe Developer Cons
 
 1. Add/modify the **[!UICONTROL Credential Name]** as required. Click **[!UICONTROL Next]**.
 
-1. Select the product profile **[!UICONTROL Smart Content Services]**. Click **[!UICONTROL Save Configured API]**. The OAuth API gets added under the connected credentials for the further use. You can copy the [!UICONTROL API key (Client ID)] or [!UICONTROL Generate access token] from it.
+1. Select the product profile **[!UICONTROL Smart Content Services]**. Click **[!UICONTROL Save Configured API]**. The OAuth API gets added under the connected credentials for further use. You can copy the [!UICONTROL API key (Client ID)] or [!UICONTROL Generate access token] from it.
 <!--
 1. On the **[!UICONTROL Select product profiles]** page, select **[!UICONTROL Smart Content Services]**. Click **[!UICONTROL Save configured API]**.
 
@@ -177,7 +177,7 @@ To use Smart Content Service APIs, create an integration in Adobe Developer Cons
 
 To configure the integration, use the values of [!UICONTROL TECHNICAL ACCOUNT ID], [!UICONTROL ORGANIZATION ID], [!UICONTROL CLIENT SECRET], and [!UICONTROL CLIENT ID] fields from the Adobe Developer Console integration. Creating a Smart Tags cloud configuration allows authentication of API requests from the [!DNL Experience Manager] deployment.
 
-1. In [!DNL Experience Manager], navigate to **[!UICONTROL Tools]** > **[!UICONTROL Cloud Service]** > **[!UICONTROL Legacy Cloud Services]** to open the [!UICONTROL Cloud Services] console.
+1. In [!DNL Experience Manager], navigate to **[!UICONTROL Tools]** > **[!UICONTROL Cloud Services]** > **[!UICONTROL Legacy Cloud Services]** to open the [!UICONTROL Cloud Services] console.
 
 1. Under the **[!UICONTROL Assets Smart Tags]**, open the configuration created above. On the service settings page, click **[!UICONTROL Edit]**.
 
