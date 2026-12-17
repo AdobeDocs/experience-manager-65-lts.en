@@ -1,6 +1,6 @@
 ---
 title: Dynamic Media newsletter archive
-description: The archived Dynamic Media Newsletter by Experience League was a monthly newsletter. It was designed to help you get up to speed with Dynamic Media and Dynamic Media Classic so that you could realize value right away. The archived newsletters contain valuable knowledge-building resources that were available in this one-stop shop newsletter that is now discontinued. Archived newsletters include how-to videos and solution overviews. There are also introductions to key features and capabilities like image presets, viewer presets, and video profiles.
+description: The discontinued Dynamic Media Newsletter archive includes how-to videos, solution overviews, and intros to image presets, viewer presets, and video profiles.
 keywords: Dynamic Media;newsletter;product updates;tips and tricks;events;customer success;blog;blogs;images;videos;features;capabilities
 contentOwner: Rick Brough
 solution: Experience Manager, Experience Manager Assets
@@ -34,9 +34,9 @@ role_v2:
 >
 >The monthly newsletter is now discontinued. However, you can still access the newsletter archives below.
 
-The Dynamic Media Newsletter by Experience League was designed to help you get up to speed with Dynamic Media and Dynamic Media Classic so that you could start realizing value right away.
+The Dynamic Media Newsletter by Experience League helps you learn about Dynamic Media and Dynamic Media Classic to start realizing value right away.
 
-In this one-stop shop archived newsletter, you can find valuable knowledge-building resources such as how-to videos and solution overviews. There are also introductions to key features and capabilities like image presets, viewer presets, and video profiles.
+In this archived newsletter, you can find valuable knowledge-building resources such as how-to videos and solution overviews. There are also introductions to key features and capabilities like image presets, viewer presets, and video profiles.
 
 <!--
 ## Get inspired - Stay informed
@@ -68,7 +68,7 @@ In this one-stop shop archived newsletter, you can find valuable knowledge-build
     In this issue:
 
   * Explore three ways your rich media investment can help during these challenging times.
-  * Sign up for the webinar to learn how to lighten your page load with Smart Imaging.
+  * To learn how to lighten your page load with Smart Imaging, sign up for the webinar.
   * Watch the on-demand Skill Builder webinars for Dynamic Media Classic.
   * View the Dynamic Media sessions from Online Adobe Summit 2020.
   * Learn more about Adobe's free Dynamic Media Classic audits.
@@ -80,7 +80,7 @@ In this one-stop shop archived newsletter, you can find valuable knowledge-build
 
   * Attend new Skill Builder Webinars and transform into a Dynamic Media Classic expert.
   * See where you can find Dynamic Media at Adobe Summit 2020.
-  * Explore how to use the cropping magic of Dynamic Media.
+  * Explore how to use the cropping capabilities of Dynamic Media.
   * To help you get more value from Dynamic Media Classic, take advantage of a free audit from Adobe.
   * Learn about the new user interface for Dynamic Media Classic.
   * Meet `Georgia Myers` of the Adobe Account Team for Adobe Experience Cloud.
@@ -102,7 +102,7 @@ In this one-stop shop archived newsletter, you can find valuable knowledge-build
   * A refresh of the Dynamic Media Classic user interface.
   * Powerful new security features.
   * How Adobe is preparing so you have a successful holiday season.
-  * Share the newsletter with your colleagues to build team expertise.
+  * To build team expertise, share the newsletter with your colleagues.
   * Meet `Apoorva Gupta`, Senior Product Manager, Dynamic Media.
 
 * **[October 2019, Issue 10](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_10_2019_Oct.html)**
@@ -110,38 +110,38 @@ In this one-stop shop archived newsletter, you can find valuable knowledge-build
     In this issue:
 
   * How you can get advanced analytics on the actions visitors take in your Dynamic Media viewers.
-  * An infographic with tips for jaw dropping results from delivering high-quality images and videos.
-  * A CMSwire article that helps you understand how to update your rich media strategy to meet today's customer expectations.
+  * An infographic with tips for high-quality results from delivering high-quality images and videos.
+  * A CMSwire article helps you understand how to update your rich media strategy. It meets today's customer expectations.
   * Access to the on-demand webinar on Dynamic Media from the Skill Builder series.
   * Meet `Nick Peters`, Manager, Site Reliability Engineering, Adobe Experience Manager.
-  * Get up to speed on Dynamic Media and Dynamic Media Classic in Experience League.
+  * Learn about Dynamic Media and Dynamic Media Classic in Experience League.
 
 * **[September 2019, Issue 09](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_09_2019_Sept.html)**
 
     In this issue:
 
-  * Supercharge your customer experiences by eliminating these 9 "gotchas."
+  * Improve your customer experiences by eliminating these 9 common issues.
   * Find out how the Dynamic Media team can help you prepare for a day with higher than normal visitor traffic.
   * A second chance to catch two recent Skill Builder webinars.
   * Watch the on-demand webinar on protecting your digital assets from piracy.
   * Meet `Bridget Roman`, Senior Product Marketing Manager for Experience Manager Assets.
-  * Get up to speed on Dynamic Media and Dynamic Media Classic in Experience League.
+  * Get up to speed on Dynamic Media and Dynamic Media Classic in Adobe Experience League.
 
 * **[August 2019, Issue 08](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_08_2019_Aug.html)**
 
     In this issue:
 
   * Explore valuable features available only when you upgrade to Dynamic Media.
-  * Learn about a webinar series designed to get you up to speed on Experience Manager Assets and Dynamic Media.
-  * Start your journey getting value from Dynamic Media on Experience League.
+  * Learn about a webinar series designed to help you learn about Experience Manager Assets and Dynamic Media.
+  * Start your journey getting value from Dynamic Media on Adobe Experience League.
   * Get a sneak peek at a powerful integration coming this September that lets you analyze how visitors interact with your rich media.
-  * Meet `PieterJan Pieper`, Dynamic Media technical support wiz.
+  * Meet `PieterJan Pieper`, Dynamic Media technical support specialist.
 
 * **[July 2019, Issue 07](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_07_2019_July.html)**
 
     In this issue:
 
-  * Resources and information that let you properly manage your high-value assets to confidently deliver experiences that keep your visitors coming back.
+  * Resources and information let you properly manage your high-value assets. They help you confidently deliver experiences that keep your visitors coming back.
   * Learn about an upcoming webinar on protecting your digital assets.
   * Next stops on the information-filled Adobe Insider Tour.
   * Exciting capabilities available when you have Dynamic Media within Experience Manager Assets (Experience Manager Assets).
@@ -152,8 +152,8 @@ In this one-stop shop archived newsletter, you can find valuable knowledge-build
 
     In this issue:
 
-  * Enjoy videos that highlight the awesomeness of upgrading to Dynamic Media within Experience Manager Assets.
-  * Watch key how-to videos in Experience League.
+  * Enjoy videos that highlight the benefits of upgrading to Dynamic Media within Experience Manager Assets.
+  * Watch key how-to videos in Adobe Experience League.
   * Learn more about the upcoming Adobe Insider Tour.
   * Read about how you can protect your digital assets from being pirated.
   * Learn about AI-driven Smart Crop for images.
@@ -164,14 +164,14 @@ In this one-stop shop archived newsletter, you can find valuable knowledge-build
     In this issue:
 
   * Explore top ten hidden features of Dynamic Media Classic in a blog posting.
-  * Watch key how-to videos in Experience League.
+  * Watch key how-to videos in Adobe Experience League.
   * Learn about the upcoming Adobe Insider Tour.
   * To update your rich media strategy, read a three-part blog series.
   * Learn about AI-driven video smart cropping.
 
 * **[April 2019, Issue 04](https://experienceleague.adobe.com/tools/dynamic-media-demo/newsletter/Dynamic_Media_Newsletter_04_2019_April.html)**
 
-    Welcome to the inauguration issue of the Dynamic Media Newsletter. Adobe's new monthly newsletter is filled with news, events, and resources. The content is for users of Dynamic Media within Experience Manager Assets and Adobe Dynamic Media Classic.
+    Welcome to the inaugural issue of the Dynamic Media Newsletter. Adobe's new monthly newsletter is filled with news, events, and resources. The content is for users of Dynamic Media within Experience Manager Assets and Adobe Dynamic Media Classic.
 
     In this issue:
 
