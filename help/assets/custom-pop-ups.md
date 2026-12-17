@@ -28,9 +28,9 @@ role_v2:
 ---
 # Create custom pop-ups using Quickview {#using-quickviews-to-create-custom-pop-ups}
 
-The default Quickview is used in ecommerce experiences by which a pop-up is displayed with product information to drive a purchase. However, you can trigger custom content to display in the pop-ups. Depending on the viewer, this functionality lets users select on a hotspot, or a thumbnail image, or on an image map to see information or related content.
+The default Quickview is used in ecommerce experiences, where a pop-up is displayed with product information to drive a purchase. To display custom content in the pop-ups, you can trigger them. Depending on the viewer, this functionality lets users select a hotspot, or a thumbnail image, or an image map to see information or related content.
 
-Quickview is supported by the following viewers in Dynamic Media:
+The following viewers in Dynamic Media support Quickview:
 
 * Interactive image (clickable hotspots)
 * Interactive video (clickable thumbnail images during video playback)
@@ -42,7 +42,7 @@ While the functionality of each viewer differs, the process of creating a Quickv
 
 1. Create a Quickview for an uploaded asset.
 
-   You typically create a Quickview the same time that you edit an asset for use with the viewer you are using.
+   You typically create a Quickview at the same time that you edit an asset for use with the viewer you are using.
 
    <table>
     <tbody>
@@ -65,7 +65,7 @@ While the functionality of each viewer differs, the process of creating a Quickv
     </tbody>
    </table>
 
-1. Obtain the viewer embed code to Integrate the viewer within your website.
+1. To integrate the viewer within your website, obtain the viewer embed code.
 
    <table>
     <tbody>
@@ -159,7 +159,7 @@ While the functionality of each viewer differs, the process of creating a Quickv
 
         * Update the `loadQuickView(sku,*var1*,*var2*)` call if you are adding additional variables.
 
-    * Create a simple `loadQuickView` () function on page, outside of the viewer.
+    * Create a simple `loadQuickView`() function on page, outside of the viewer.
 
       For example, the following writes the value of SKU to the browser console:
 
@@ -199,7 +199,7 @@ While the functionality of each viewer differs, the process of creating a Quickv
    </div>
    ```
 
-1. Add a function so you can update the SKU value in the pop-up; make the pop-up visible by replacing the simple function created in step 5. with the following:
+1. Add a function so you can update the SKU value in the pop-up; make the pop-up visible by replacing the simple function created in step 5 with the following:
 
    ```xml
    <script type="text/javascript">
