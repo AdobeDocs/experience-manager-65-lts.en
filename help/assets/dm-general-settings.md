@@ -2,6 +2,7 @@
 title: Configure Dynamic Media General Settings
 description: Learn how to manage General Settings in Dynamic Media. You can set your publish server name and origin server name here and set an image overwrite option. There are also default upload options for unsharp masking of images, and upload options for how you want to process PostScript, Adobe Photoshop, PDF, and Adobe Illustrator files.
 feature: Image Profiles
+contentOwner: Rick Brough
 role: User, Admin
 mini-toc-levels: 4
 solution: Experience Manager, Experience Manager Assets

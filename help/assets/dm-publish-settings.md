@@ -2,6 +2,7 @@
 title: Configure Dynamic Media Publish Setup for Image Server
 description: Learn how to configure Dynamic Media Publish Setup for Image Server so you can publish assets. You can also test your assets before making them public.
 feature: Image Profiles
+contentOwner: Rick Brough
 role: User, Admin
 mini-toc-levels: 4
 solution: Experience Manager, Experience Manager Assets
